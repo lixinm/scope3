@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: >-
+  If you use this replication package, please cite both the software and the
+  accompanying article (see preferred-citation).
+title: >-
+  Replication package for "Large Missing Emissions in Corporate Scope 3
+  Disclosures"
+type: software
+repository-code: "https://github.com/lixinm/scope3"
+license: MIT
+version: 1.1.0
+doi: 10.5281/zenodo.25519177
+authors:
+  - family-names: Li
+    given-names: Xinmeng
+  - family-names: Katafuchi
+    given-names: Yuya
+  - family-names: Moran
+    given-names: Daniel
+  - family-names: Yamada
+    given-names: Taiki
+  - family-names: Fujii
+    given-names: Hidemichi
+  - family-names: Kanemoto
+    given-names: Keiichiro
+    email: keiichiro.kanemoto@gmail.com
+preferred-citation:
+  type: article
+  status: submitted
+  title: Large Missing Emissions in Corporate Scope 3 Disclosures
+  journal: Nature Communications
+  year: 2026
+  authors:
+    - family-names: Li
+      given-names: Xinmeng
+    - family-names: Katafuchi
+      given-names: Yuya
+    - family-names: Moran
+      given-names: Daniel
+    - family-names: Yamada
+      given-names: Taiki
+    - family-names: Fujii
+      given-names: Hidemichi
+    - family-names: Kanemoto
+      given-names: Keiichiro

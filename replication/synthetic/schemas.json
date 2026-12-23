@@ -1,0 +1,267 @@
+{
+  "schema_version": 2,
+  "contains_values": false,
+  "coverage": "Pipeline-consumed interface for replication Steps 0-5",
+  "notes": [
+    "No proprietary values, identifiers, row counts, or coefficient ranges are included.",
+    "CSV type labels describe semantic fields; CSV readers may infer a narrower compatible type.",
+    "The synthetic fixture has 19 BASE_PATH files, 16 DATA_ROOT source files, and one Step 0-derived DATA_ROOT file for three countries.",
+    "The five link schemas expose only the semantic fields consumed by the synthetic reference builder; they are not vendor delivery specifications."
+  ],
+  "tabular_files": [
+    {
+      "path": "data/GHG/Edgar/df_EDGAR_CO2.csv",
+      "format": "CSV",
+      "columns": ["ISO_COUNTRY", "IPCC_CODE", "CO2"],
+      "types": ["String", "String", "Float64"]
+    },
+    {
+      "path": "data/GHG/Edgar/df_ipcc_sic.csv",
+      "format": "CSV",
+      "columns": ["IPCC_CODE", "SIC_CODE"],
+      "types": ["String", "String"]
+    },
+    {
+      "path": "data/GHG/Edgar/df_non_CO2.csv",
+      "format": "CSV",
+      "columns": ["ISO_COUNTRY", "IPCC_CODE", "non_CO2"],
+      "types": ["String", "String", "Float64"]
+    },
+    {
+      "path": "data/GHG/GHG_CDP/g_CDP.csv",
+      "format": "CSV",
+      "columns": ["account_name", "isin", "accounting_year", "g_S1", "g_S2", "FACTSET_ENTITY_ID"],
+      "types": ["String", "String", "Int64", "Float64", "StringOrFloat64OrMissing", "String"]
+    },
+    {
+      "path": "data/GHG/GHG_CDP/g_CDP_S3.csv",
+      "format": "CSV",
+      "columns": ["isin", "g_S3_CDP_c", "FACTSET_ENTITY_ID", "accounting_year"],
+      "types": ["String", "Float64", "String", "Int64"]
+    },
+    {
+      "path": "data/GHG/GHG_CDP/g_CDP_S3_upstream.csv",
+      "format": "CSV",
+      "columns": ["account_name", "isin", "accounting_year", "row", "source", "value", "FACTSET_ENTITY_ID"],
+      "types": ["String", "String", "Int64", "Int64", "String", "Float64", "String"]
+    },
+    {
+      "path": "data/GHG/GHG_CDP/subr_gS1_CDP.csv",
+      "format": "CSV",
+      "columns": ["FACTSET_ENTITY_ID", "FISCAL_YEAR", "SUB_COUNTRY_ISO", "g_S1"],
+      "types": ["String", "Int64", "String", "Float64OrMissing"]
+    },
+    {
+      "path": "data/GHG/GHG_CDP/subr_gS2_CDP.csv",
+      "format": "CSV",
+      "columns": ["FACTSET_ENTITY_ID", "FISCAL_YEAR", "SUB_COUNTRY_ISO", "g_S2"],
+      "types": ["String", "Int64", "String", "Float64OrMissing"]
+    },
+    {
+      "path": "data/GHG/IEA/IEA_all.csv",
+      "format": "CSV",
+      "columns": ["COUNTRY", "PRODUCT", "YEAR", "FLOW", "UNIT", "VALUE"],
+      "types": ["String", "String", "Int64", "String", "String", "Float64"]
+    },
+    {
+      "path": "data/GHG/IEA/concordance_IEA_SIC.csv",
+      "format": "CSV",
+      "columns": ["FLOW", "FLOW_LONG", "SIC_CODE", "SIC_DESC"],
+      "types": ["String", "String", "String", "String"]
+    },
+    {
+      "path": "data/GHG/IEA/energy_emission_factor.csv",
+      "format": "CSV",
+      "columns": ["PRODUCT", "PRODUCT_LONG", "CO2", "CH4_kg", "N2O_kg", "CH4", "N2O", "Column8", "Column9", "carbon_contents", "Column11"],
+      "types": ["StringOrMissing", "String", "Int64", "Int64", "Float64", "Int64", "Int64", "Missing", "Missing", "Float64OrMissing", "Int64OrMissing"]
+    },
+    {
+      "path": "data/GHG/JPN_METI_2015_gS1.csv",
+      "format": "CSV",
+      "columns": ["FACTSET_ENTITY_ID_SEGMENT_SUB", "PROPER_NAME", "SECTOR_CODE", "g_S1"],
+      "types": ["String", "String", "Int64OrString", "Float64"]
+    },
+    {
+      "path": "data/GHG/JPN_METI_2015_g_i.csv",
+      "format": "CSV",
+      "columns": ["SECTOR_CODE", "SECTOR_CODE_DESC", "x", "B", "CO2", "N2O", "CH4", "HFCs", "PFCs", "SF6", "NF3", "GHG6"],
+      "types": ["String", "String", "Float64", "Int64OrMissing", "Float64", "Float64OrMissing", "Float64OrMissing", "Float64OrMissing", "Float64OrMissing", "Float64OrMissing", "Float64OrMissing", "Float64"]
+    },
+    {
+      "path": "data/GHG/US/f_NAISC.xlsx",
+      "format": "XLSX",
+      "sheet": "2015",
+      "columns": ["GHGRP_ID", "NAICS_CODE"],
+      "types": ["Int64", "Int64OrString"]
+    },
+    {
+      "path": "data/GHG/US/g_EPA_f_2015.csv",
+      "format": "CSV",
+      "columns": ["GHGRP_ID", "Facility_name", "FACTSET_ENTITY_ID", "PROPER_NAME", "GHG_type", "g_f", "matching_source"],
+      "types": ["Int64", "String", "String", "String", "String", "Float64", "String"]
+    },
+    {
+      "path": "data/GHG_related/gistfile1.txt",
+      "format": "JSON",
+      "object_keys": ["alpha2Code", "alpha3Code", "borders", "capital", "currencies", "flag", "languages", "name", "population", "region", "subregion", "timezones"]
+    },
+    {
+      "path": "data/for_app/p_SIC_mod.csv",
+      "format": "CSV",
+      "columns": ["FACTSET_ENTITY_ID_SEGMENT", "FF_SIC_CODE", "PROPER_NAME", "ISO_COUNTRY", "SIC_mod"],
+      "types": ["String", "Int64", "String", "String", "Int64"]
+    },
+    {
+      "path": "data/tmp_files/bea_naics_2012_2017_concordance.csv",
+      "format": "CSV",
+      "columns": ["BEA", "BEA_DESC", "NAICS_2012", "NAICS_2012_DESC", "NAICS_2017", "NAICS_2017_DESC"],
+      "types": ["String", "String", "Int64OrString", "String", "Int64OrString", "String"]
+    },
+    {
+      "path": "data/tmp_files/df_SIC_desc.jld2",
+      "format": "JLD2",
+      "variable": "df_SIC_desc",
+      "columns": ["SIC_CODE", "SIC_DESC"],
+      "types": ["StringOrMissing", "String"]
+    }
+  ],
+  "reference_construction": {
+    "synthetic_only": true,
+    "input_directory": "<DATA_ROOT>/IO/EIO/EMRIO/2015/reference_inputs",
+    "marker": "manifest.json",
+    "builder": "pipeline/00_build_reference_emrio.jl",
+    "production_method_doi": "10.1038/s41467-025-66083-2",
+    "scope": "Small reference implementation of link valuation, numeric-over-binary precedence, NOS/OS residual allocation, and constrained RAS balancing; not the production EMRIO construction system.",
+    "raw_files": [
+      {
+        "path": "node_accounts.csv",
+        "format": "CSV",
+        "columns": ["NODE_INDEX", "NODE_TYPE", "FACTSET_ENTITY_ID", "SECTOR_CODE", "LABEL", "DATE", "CURRENCY", "ISO_COUNTRY", "FACTSET_ENTITY_ID_SEGMENT", "PROPER_NAME", "FACTSET_ENTITY_ID_SEGMENT_SUB", "FF_LABOR_EXP_modified_estimated_unconsolidated_cpq", "FF_EBIT_OPER_modified_estimated_unconsolidated_cpq", "FF_TAX_NON_INC_modified_estimated_unconsolidated_cpq", "FF_SUBSIDIES_modified_estimated_unconsolidated_cpq", "FF_DEP_AMORT_EXP_modified_estimated_unconsolidated_cpq", "FF_VALUE_ADDED_modified_estimated_unconsolidated_cpq", "FF_SALES_modified_estimated_unconsolidated_cpq", "FF_TOTAL_INTERMEDIATE_DEMAND_modified_estimated_unconsolidated_cpq", "FF_IMPORT_modified_estimated_unconsolidated_cpq", "FF_DOMESTIC_INTERMEDIATE_DEMAND_modified_estimated_unconsolidated_cpq", "ROW_SECTOR_CODE", "FACTSET_ENTITY_ID_SEGMENT_SUB_COMMODITY", "FF_COMMODITY_SALES_modified_estimated_unconsolidated_cpq"],
+        "types": ["Int64", "String", "String", "String", "String", "Date", "String", "String", "String", "String", "String", "Float64", "Float64", "Float64", "Float64", "Float64", "Float64", "Float64", "Float64", "Float64", "Float64", "String", "String", "Float64"]
+      },
+      {
+        "path": "sector_transactions.csv",
+        "format": "CSV",
+        "columns": ["SUPPLIER_COUNTRY", "SUPPLIER_SECTOR_CODE", "CUSTOMER_COUNTRY", "CUSTOMER_SECTOR_CODE", "TRANSACTION_VALUE_USD"],
+        "types": ["String", "String", "String", "String", "Float64"]
+      },
+      {
+        "path": "b2b_revenue_percent.csv",
+        "format": "CSV",
+        "link_category": "A",
+        "columns": ["RELATIONSHIP_ID", "SUPPLIER_ENTITY_ID", "CUSTOMER_ENTITY_ID", "START_DATE", "END_DATE", "REVENUE_PERCENT"],
+        "types": ["String", "String", "String", "Date", "Date", "Float64"]
+      },
+      {
+        "path": "b2b_binary.csv",
+        "format": "CSV",
+        "link_category": "B",
+        "columns": ["RELATIONSHIP_ID", "SUPPLIER_ENTITY_ID", "CUSTOMER_ENTITY_ID", "START_DATE", "END_DATE", "RELATIONSHIP_PRESENT"],
+        "types": ["String", "String", "String", "Date", "Date", "Int64"]
+      },
+      {
+        "path": "bol_weight_hs_usd.csv",
+        "format": "CSV",
+        "link_category": "C",
+        "columns": ["BOL_ID", "EXPORTER_ENTITY_ID", "IMPORTER_ENTITY_ID", "EXPORTER_COUNTRY", "IMPORTER_COUNTRY", "SHIPMENT_DATE", "HS_CODE", "WEIGHT_KG", "TRANSACTION_VALUE_USD"],
+        "types": ["String", "String", "String", "String", "String", "Date", "String", "Float64", "Float64"]
+      },
+      {
+        "path": "bol_weight_only.csv",
+        "format": "CSV",
+        "link_category": "D",
+        "columns": ["BOL_ID", "EXPORTER_ENTITY_ID", "IMPORTER_ENTITY_ID", "EXPORTER_COUNTRY", "IMPORTER_COUNTRY", "SHIPMENT_DATE", "HS_CODE", "WEIGHT_KG"],
+        "types": ["String", "String", "String", "String", "String", "Date", "String", "Float64"]
+      },
+      {
+        "path": "bol_binary.csv",
+        "format": "CSV",
+        "link_category": "E",
+        "columns": ["BOL_ID", "EXPORTER_ENTITY_ID", "IMPORTER_ENTITY_ID", "EXPORTER_COUNTRY", "IMPORTER_COUNTRY", "SHIPMENT_DATE", "RELATIONSHIP_PRESENT"],
+        "types": ["String", "String", "String", "String", "String", "Date", "Int64"]
+      },
+      {
+        "path": "hs_unit_values.csv",
+        "format": "CSV",
+        "columns": ["HS_CODE", "SECTOR_CODE", "UNIT_VALUE_USD_PER_KG"],
+        "types": ["String", "String", "Float64"]
+      }
+    ],
+    "allocation_contract": [
+      "Revenue-percent records are converted to supplier-company transaction values.",
+      "BoL USD values are direct numeric seeds; weight-only BoL values use the HS unit-value table.",
+      "Numeric links take precedence over binary links.",
+      "Binary links define eligible NOS-to-NOS cells but not exogenous monetary values.",
+      "Numeric company links are expanded with weights proportional to sector-block value times supplier and customer output.",
+      "The synthetic manifest declares the binary-versus-OS prior multiplier used before RAS.",
+      "OS-related cells absorb residuals and constrained RAS restores every sector block's supplier and customer margins without negative flows."
+    ]
+  },
+  "data_root_interfaces": [
+    {
+      "path_pattern": "FactSet/{Financial,Shipping,Supplychain}/*_sec_entity.txt",
+      "format": "pipe-delimited text",
+      "columns": ["FSYM_ID", "FACTSET_ENTITY_ID"],
+      "types": ["String", "String"]
+    },
+    {
+      "path_pattern": "IO/EIO/DEIO/{COUNTRY}/2015/data_*.jld2",
+      "format": "JLD2",
+      "variable": "nt_data_country_r",
+      "required_fields": ["IOT_SUT", "C_i_j", "C_i_sic", "C_j_sic", "C_i_sic_col", "C_j_sic_col", "num_i", "num_j", "desc_i", "desc_j"],
+      "required_nested_fields": {
+        "IOT_SUT": ["x_j", "x_i", "row_num", "col_num", "row_desc", "col_desc", "io_type"],
+        "num_j": ["COL_NUMBER", "SECTOR_CODE"],
+        "C_j_sic_col": ["SIC_CODE", "COL_NUMBER"],
+        "desc_i": ["SECTOR_CODE", "SECTOR_CODE_DESC"],
+        "desc_j": ["SECTOR_CODE", "SECTOR_CODE_DESC"]
+      }
+    },
+    {
+      "path_pattern": "IO/EIO/EMRIO/2015/*.jld2",
+      "format": "JLD2",
+      "variable": "nt_EMRIO",
+      "required_fields": ["EMRIO_T", "T_q_RoWd", "T_RoW_qd", "T_RoW_RoWd", "EMRIO_xq", "EMRIO_xqd", "xRoW", "xRoWd", "EMRIO_wqd", "EMRIO_yq", "EMRIO_yq_matrix", "wRoWd", "yRoW", "y_RoW_q", "att_q", "att_qd", "att_r", "att_rs", "att_s"],
+      "matrix_types": {
+        "EMRIO_T": "SparseMatrixCSC{Float64}",
+        "T_q_RoWd": "SparseMatrixCSC{Float64}",
+        "T_RoW_qd": "Matrix{Float64}",
+        "T_RoW_RoWd": "Float64",
+        "EMRIO_xq": "SparseVector{Float64}",
+        "EMRIO_xqd": "SparseMatrixCSC{Float64}"
+      }
+    },
+    {
+      "path_pattern": "tmp/nt_arranged_base_segment_*.jld2",
+      "format": "JLD2",
+      "variable": "nt_arranged_base_segment",
+      "required_paths": ["industry_mapping.full", "segment.ff_segbus_af_watt_sales_va_conv_segment"],
+      "industry_mapping_full_columns": ["PROPER_NAME", "FACTSET_ENTITY_ID", "FACTSET_ENTITY_ID_SEGMENT", "LABEL", "FF_SIC_CODE", "SALES", "ISO_COUNTRY", "DATE"],
+      "segment_columns": ["FSYM_ID", "DATE", "FF_SEGMENT_TYPE", "FF_SEGMENT_NUM", "CURRENCY", "LABEL", "SALES", "FF_SIC_CODE", "FACTSET_ENTITY_ID", "ISO_COUNTRY", "FACTSET_ENTITY_ID_SEGMENT", "PROPER_NAME"]
+    }
+  ],
+  "emrio_attribute_columns": [
+    "FACTSET_ENTITY_ID",
+    "SECTOR_CODE",
+    "LABEL",
+    "DATE",
+    "CURRENCY",
+    "ISO_COUNTRY",
+    "FACTSET_ENTITY_ID_SEGMENT",
+    "PROPER_NAME",
+    "FACTSET_ENTITY_ID_SEGMENT_SUB",
+    "FF_LABOR_EXP_modified_estimated_unconsolidated_cpq",
+    "FF_EBIT_OPER_modified_estimated_unconsolidated_cpq",
+    "FF_TAX_NON_INC_modified_estimated_unconsolidated_cpq",
+    "FF_SUBSIDIES_modified_estimated_unconsolidated_cpq",
+    "FF_DEP_AMORT_EXP_modified_estimated_unconsolidated_cpq",
+    "FF_VALUE_ADDED_modified_estimated_unconsolidated_cpq",
+    "FF_SALES_modified_estimated_unconsolidated_cpq",
+    "FF_TOTAL_INTERMEDIATE_DEMAND_modified_estimated_unconsolidated_cpq",
+    "FF_IMPORT_modified_estimated_unconsolidated_cpq",
+    "FF_DOMESTIC_INTERMEDIATE_DEMAND_modified_estimated_unconsolidated_cpq",
+    "ROW_SECTOR_CODE",
+    "FACTSET_ENTITY_ID_SEGMENT_SUB_COMMODITY",
+    "FF_COMMODITY_SALES_modified_estimated_unconsolidated_cpq"
+  ]
+}

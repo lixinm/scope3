@@ -1,0 +1,55 @@
+name: Synthetic end-to-end workflow
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  synthetic:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: replication/requirements.txt
+
+      - name: Install Python plotting dependencies
+        run: python -m pip install -r replication/requirements.txt
+
+      - name: Verify public estimates, reported holdouts and notebook inputs
+        run: python replication/test/checkpoints.py
+
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: "1.5.4"
+
+      - name: Instantiate locked Julia environment
+        run: julia --project=replication -e 'using Pkg; Pkg.instantiate()'
+
+      - name: Generate synthetic inputs
+        run: julia --project=replication replication/synthetic/generate_synthetic_data.jl
+
+      - name: Confirm generator emits no prebuilt EMRIO
+        run: test ! -f replication/synthetic/generated/data_root/IO/EIO/EMRIO/2015/20260827.jld2
+
+      - name: Run Step 0 and Steps 1-5 on synthetic inputs
+        env:
+          SCOPE3_BASE_PATH: ${{ github.workspace }}/replication/synthetic/generated/base_path
+          SCOPE3_DATA_ROOT: ${{ github.workspace }}/replication/synthetic/generated/data_root
+          SCOPE3_OUTPUT_PATH: ${{ github.workspace }}/replication/synthetic/generated/output
+          SCOPE3_CHECKPOINT_PATH: ${{ github.workspace }}/replication/synthetic/generated/checkpoints
+        run: julia --project=replication replication/run_all.jl
+
+      - name: Verify schemas, invariants, branches, and figures
+        env:
+          SCOPE3_BASE_PATH: ${{ github.workspace }}/replication/synthetic/generated/base_path
+          SCOPE3_DATA_ROOT: ${{ github.workspace }}/replication/synthetic/generated/data_root
+          SCOPE3_OUTPUT_PATH: ${{ github.workspace }}/replication/synthetic/generated/output
+          SCOPE3_CHECKPOINT_PATH: ${{ github.workspace }}/replication/synthetic/generated/checkpoints
+        run: julia --project=replication replication/synthetic/verify_synthetic.jl

@@ -1,0 +1,8 @@
+stage,artifact,rows,cols,length,rounded_active_count,total,min,p50,p90,p99,max,n_negative,check_value,note
+construct_IA,I_minus_A,30810,30810,,155186600,,,,,,,,,Sparse diagnostic only; matrix cells not released.
+compute_inverse,Leontief_inverse,30810,30810,,,,,,,,0.0,,0.0,Dense inverse not released; max=maximum absolute residual and check_value=median absolute residual for fixed checked columns.
+compute_multiplier_e_after_sut_zeroing,emission_multiplier_after_sut_zeroing,,,30810,,1.8358477418775e7,-77207.055028,192.18459,1169.838493,4975.945791,1.648074553019e6,131,,"Computed as e = fL, then SUT rows are set to zero before propagation; row-level vector not released."
+build_f_ener,energy_intensity_vector,,,30809,500,1.226714855735e6,0.0,0.0,0.0,484.754286,132882.198357,0,,Aggregate summary only; row-level vector not released.
+propagate_scope23,scope2plus3_output,,,30809,,4.073075103859299e10,-1.47266916592891e8,5759.448429,1.496371896743e6,2.6269454258783e7,3.83655935161849e8,193,,Aggregate summary of Step 4 output.
+extract_scope2,scope2_output,,,30809,,5.127355700120155e9,-1.8129217932145e7,343.891523,123384.64313,2.593929017962e6,1.5881056750017e8,131,,Aggregate summary of Step 4 output.
+compute_scope3_residual,scope3_output,,,30809,,3.5603395338472824e10,-1.45486302184687e8,4570.573129,1.313423863095e6,2.344271103208e7,3.32780712546864e8,255,,Aggregate summary of Step 4 output.

@@ -1,0 +1,1391 @@
+BEA,BEA_DESC,NAICS_2012,NAICS_2012_DESC,NAICS_2017,NAICS_2017_DESC
+1111A0,Oilseed farming,111110,Soybean Farming,111110,Soybean Farming
+1111A0,Oilseed farming,111120,Oilseed (except Soybean) Farming,111120,Oilseed (except Soybean) Farming
+1111B0,Grain farming,111191,Oilseed and Grain Combination Farming,111191,Oilseed and Grain Combination Farming
+1111B0,Grain farming,111199,All Other Grain Farming,111199,All Other Grain Farming
+1111B0,Grain farming,111130,Dry Pea and Bean Farming,111130,Dry Pea and Bean Farming
+1111B0,Grain farming,111140,Wheat Farming,111140,Wheat Farming
+1111B0,Grain farming,111150,Corn Farming,111150,Corn Farming
+1111B0,Grain farming,111160,Rice Farming,111160,Rice Farming
+111200,Vegetable and melon farming,111211,Potato Farming,111211,Potato Farming
+111200,Vegetable and melon farming,111219,Other Vegetable (except Potato) and Melon Farming,111219,Other Vegetable (except Potato) and Melon Farming
+111300,Fruit and tree nut farming,111310,Orange Groves,111310,Orange Groves
+111300,Fruit and tree nut farming,111320,Citrus (except Orange) Groves,111320,Citrus (except Orange) Groves
+111300,Fruit and tree nut farming,111331,Apple Orchards,111331,Apple Orchards
+111300,Fruit and tree nut farming,111332,Grape Vineyards,111332,Grape Vineyards
+111300,Fruit and tree nut farming,111333,Strawberry Farming,111333,Strawberry Farming
+111300,Fruit and tree nut farming,111334,Berry (except Strawberry) Farming,111334,Berry (except Strawberry) Farming
+111300,Fruit and tree nut farming,111335,Tree Nut Farming,111335,Tree Nut Farming
+111300,Fruit and tree nut farming,111336,Fruit and Tree Nut Combination Farming,111336,Fruit and Tree Nut Combination Farming
+111300,Fruit and tree nut farming,111339,Other Noncitrus Fruit Farming,111339,Other Noncitrus Fruit Farming
+111400,"Greenhouse, nursery, and floriculture production",111411,Mushroom Production,111411,Mushroom Production
+111400,"Greenhouse, nursery, and floriculture production",111419,Other Food Crops Grown Under Cover,111419,Other Food Crops Grown Under Cover
+111400,"Greenhouse, nursery, and floriculture production",111421,Nursery and Tree Production,111421,Nursery and Tree Production
+111400,"Greenhouse, nursery, and floriculture production",111422,Floriculture Production,111422,Floriculture Production
+111900,Other crop farming,111910,Tobacco Farming,111910,Tobacco Farming
+111900,Other crop farming,111920,Cotton Farming,111920,Cotton Farming
+111900,Other crop farming,111930,Sugarcane Farming,111930,Sugarcane Farming
+111900,Other crop farming,111940,Hay Farming,111940,Hay Farming
+111900,Other crop farming,111991,Sugar Beet Farming,111991,Sugar Beet Farming
+111900,Other crop farming,111992,Peanut Farming,111992,Peanut Farming
+111900,Other crop farming,111998,All Other Miscellaneous Crop Farming,111998,All Other Miscellaneous Crop Farming
+112120,Dairy cattle and milk production,112120,Dairy Cattle and Milk Production,112120,Dairy Cattle and Milk Production
+1121A0,"Beef cattle ranching and farming, including feedlots and dual-purpose ranching and farming",112111,Beef Cattle Ranching and Farming,112111,Beef Cattle Ranching and Farming
+1121A0,"Beef cattle ranching and farming, including feedlots and dual-purpose ranching and farming",112112,Cattle Feedlots,112112,Cattle Feedlots
+1121A0,"Beef cattle ranching and farming, including feedlots and dual-purpose ranching and farming",112130,Dual-Purpose Cattle Ranching and Farming,112130,Dual-Purpose Cattle Ranching and Farming
+112300,Poultry and egg production,112310,Chicken Egg Production,112310,Chicken Egg Production
+112300,Poultry and egg production,112320,Broilers and Other Meat Type Chicken Production,112320,Broilers and Other Meat Type Chicken Production
+112300,Poultry and egg production,112330,Turkey Production,112330,Turkey Production
+112300,Poultry and egg production,112340,Poultry Hatcheries,112340,Poultry Hatcheries
+112300,Poultry and egg production,112390,Other Poultry Production,112390,Other Poultry Production
+112A00,"Animal production, except cattle and poultry and eggs",112210,Hog and Pig Farming,112210,Hog and Pig Farming
+112A00,"Animal production, except cattle and poultry and eggs",112910,Apiculture,112910,Apiculture
+112A00,"Animal production, except cattle and poultry and eggs",112920,Horses and Other Equine Production,112920,Horses and Other Equine Production
+112A00,"Animal production, except cattle and poultry and eggs",112930,Fur-Bearing Animal and Rabbit Production,112930,Fur-Bearing Animal and Rabbit Production
+112A00,"Animal production, except cattle and poultry and eggs",112990,All Other Animal Production,112990,All Other Animal Production
+112A00,"Animal production, except cattle and poultry and eggs",112410,Sheep Farming,112410,Sheep Farming
+112A00,"Animal production, except cattle and poultry and eggs",112420,Goat Farming,112420,Goat Farming
+112A00,"Animal production, except cattle and poultry and eggs",112511,Finfish Farming and Fish Hatcheries,112511,Finfish Farming and Fish Hatcheries
+112A00,"Animal production, except cattle and poultry and eggs",112512,Shellfish Farming,112512,Shellfish Farming
+112A00,"Animal production, except cattle and poultry and eggs",112519,Other Aquaculture,112519,Other Aquaculture
+113000,Forestry and logging,113110,Timber Tract Operations,113110,Timber Tract Operations
+113000,Forestry and logging,113210,Forest Nurseries and Gathering of Forest Products,113210,Forest Nurseries and Gathering of Forest Products
+113000,Forestry and logging,113310,Logging,113310,Logging
+114000,"Fishing, hunting and trapping",114111,Finfish Fishing,114111,Finfish Fishing
+114000,"Fishing, hunting and trapping",114112,Shellfish Fishing,114112,Shellfish Fishing
+114000,"Fishing, hunting and trapping",114119,Other Marine Fishing,114119,Other Marine Fishing
+114000,"Fishing, hunting and trapping",114210,Hunting and Trapping,114210,Hunting and Trapping
+115000,Support activities for agriculture and forestry,115111,Cotton Ginning,115111,Cotton Ginning
+115000,Support activities for agriculture and forestry,115112,"Soil Preparation, Planting, and Cultivating",115112,"Soil Preparation, Planting, and Cultivating"
+115000,Support activities for agriculture and forestry,115113,"Crop Harvesting, Primarily by Machine",115113,"Crop Harvesting, Primarily by Machine"
+115000,Support activities for agriculture and forestry,115114,Postharvest Crop Activities (except Cotton Ginning),115114,Postharvest Crop Activities (except Cotton Ginning)
+115000,Support activities for agriculture and forestry,115115,Farm Labor Contractors and Crew Leaders,115115,Farm Labor Contractors and Crew Leaders
+115000,Support activities for agriculture and forestry,115116,Farm Management Services,115116,Farm Management Services
+115000,Support activities for agriculture and forestry,115210,Support Activities for Animal Production,115210,Support Activities for Animal Production
+115000,Support activities for agriculture and forestry,115310,Support Activities for Forestry,115310,Support Activities for Forestry
+211000,Oil and gas extraction,211111,Crude Petroleum and Natural Gas Extraction - crude petroleum extraction,211120,Crude Petroleum Extraction
+211000,Oil and gas extraction,211111,Crude Petroleum and Natural Gas Extraction - natural gas extraction,211130,Natural Gas Extraction
+211000,Oil and gas extraction,211112,Natural Gas Liquid Extraction,211130,Natural Gas Extraction
+212100,Coal mining,212111,Bituminous Coal and Lignite Surface Mining,212111,Bituminous Coal and Lignite Surface Mining
+212100,Coal mining,212112,Bituminous Coal Underground Mining,212112,Bituminous Coal Underground Mining
+212100,Coal mining,212113,Anthracite Mining,212113,Anthracite Mining
+212230,"Copper, nickel, lead, and zinc mining",212231,Lead Ore and Zinc Ore Mining,212230,"Copper, Nickel, Lead, and Zinc Mining"
+212230,"Copper, nickel, lead, and zinc mining",212234,Copper Ore and Nickel Ore Mining,212230,"Copper, Nickel, Lead, and Zinc Mining"
+2122A0,"Iron, gold, silver, and other metal ore mining",212210,Iron Ore Mining,212210,Iron Ore Mining
+2122A0,"Iron, gold, silver, and other metal ore mining",212221,Gold Ore Mining,212221,Gold Ore Mining
+2122A0,"Iron, gold, silver, and other metal ore mining",212222,Silver Ore Mining,212222,Silver Ore Mining
+2122A0,"Iron, gold, silver, and other metal ore mining",212291,Uranium-Radium-Vanadium Ore Mining,212291,Uranium-Radium-Vanadium Ore Mining
+2122A0,"Iron, gold, silver, and other metal ore mining",212299,All Other Metal Ore Mining,212299,All Other Metal Ore Mining
+212310,Stone mining and quarrying,212311,Dimension Stone Mining and Quarrying,212311,Dimension Stone Mining and Quarrying
+212310,Stone mining and quarrying,212312,Crushed and Broken Limestone Mining and Quarrying,212312,Crushed and Broken Limestone Mining and Quarrying
+212310,Stone mining and quarrying,212313,Crushed and Broken Granite Mining and Quarrying,212313,Crushed and Broken Granite Mining and Quarrying
+212310,Stone mining and quarrying,212319,Other Crushed and Broken Stone Mining and Quarrying,212319,Other Crushed and Broken Stone Mining and Quarrying
+2123A0,Other nonmetallic mineral mining and quarrying,212321,Construction Sand and Gravel Mining,212321,Construction Sand and Gravel Mining
+2123A0,Other nonmetallic mineral mining and quarrying,212322,Industrial Sand Mining,212322,Industrial Sand Mining
+2123A0,Other nonmetallic mineral mining and quarrying,212324,Kaolin and Ball Clay Mining,212324,Kaolin and Ball Clay Mining
+2123A0,Other nonmetallic mineral mining and quarrying,212325,Clay and Ceramic and Refractory Minerals Mining,212325,Clay and Ceramic and Refractory Minerals Mining
+2123A0,Other nonmetallic mineral mining and quarrying,212391,"Potash, Soda, and Borate Mineral Mining",212391,"Potash, Soda, and Borate Mineral Mining"
+2123A0,Other nonmetallic mineral mining and quarrying,212392,Phosphate Rock Mining,212392,Phosphate Rock Mining
+2123A0,Other nonmetallic mineral mining and quarrying,212393,Other Chemical and Fertilizer Mineral Mining,212393,Other Chemical and Fertilizer Mineral Mining
+2123A0,Other nonmetallic mineral mining and quarrying,212399,All Other Nonmetallic Mineral Mining,212399,All Other Nonmetallic Mineral Mining
+213111,Drilling oil and gas wells,213111,Drilling Oil and Gas Wells,213111,Drilling Oil and Gas Wells
+21311A,Other support activities for mining,213112,Support Activities for Oil and Gas Operations,213112,Support Activities for Oil and Gas Operations
+21311A,Other support activities for mining,213113,Support Activities for Coal Mining,213113,Support Activities for Coal Mining
+21311A,Other support activities for mining,213114,Support Activities for Metal Mining,213114,Support Activities for Metal Mining
+21311A,Other support activities for mining,213115,Support Activities for Nonmetallic Minerals (except Fuels) Mining,213115,Support Activities for Nonmetallic Minerals (except Fuels) Mining
+221100,"Electric power generation, transmission, and distribution",221111,Hydroelectric Power Generation,221111,Hydroelectric Power Generation
+221100,"Electric power generation, transmission, and distribution",221112,Fossil Fuel Electric Power Generation,221112,Fossil Fuel Electric Power Generation
+221100,"Electric power generation, transmission, and distribution",221113,Nuclear Electric Power Generation,221113,Nuclear Electric Power Generation
+221100,"Electric power generation, transmission, and distribution",221114,Solar Electric Power Generation,221114,Solar Electric Power Generation
+221100,"Electric power generation, transmission, and distribution",221115,Wind Electric Power Generation,221115,Wind Electric Power Generation
+221100,"Electric power generation, transmission, and distribution",221116,Geothermal Electric Power Generation,221116,Geothermal Electric Power Generation
+221100,"Electric power generation, transmission, and distribution",221117,Biomass Electric Power Generation,221117,Biomass Electric Power Generation
+221100,"Electric power generation, transmission, and distribution",221118,Other Electric Power Generation,221118,Other Electric Power Generation
+221100,"Electric power generation, transmission, and distribution",221121,Electric Bulk Power Transmission and Control,221121,Electric Bulk Power Transmission and Control
+221100,"Electric power generation, transmission, and distribution",221122,Electric Power Distribution,221122,Electric Power Distribution
+221200,Natural gas distribution,221210,Natural Gas Distribution,221210,Natural Gas Distribution
+221300,"Water, sewage and other systems",221310,Water Supply and Irrigation Systems,221310,Water Supply and Irrigation Systems
+221300,"Water, sewage and other systems",221320,Sewage Treatment Facilities,221320,Sewage Treatment Facilities
+221300,"Water, sewage and other systems",221330,Steam and Air-Conditioning Supply,221330,Steam and Air-Conditioning Supply
+230301,Nonresidential maintenance and repair,236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders)
+230301,Nonresidential maintenance and repair,236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders)
+230301,Nonresidential maintenance and repair,236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders
+230301,Nonresidential maintenance and repair,236118,Residential Remodelers,236118,Residential Remodelers
+230301,Nonresidential maintenance and repair,236210,Industrial Building Construction,236210,Industrial Building Construction
+230301,Nonresidential maintenance and repair,236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction
+230301,Nonresidential maintenance and repair,237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction
+230301,Nonresidential maintenance and repair,237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+230301,Nonresidential maintenance and repair,237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction
+230301,Nonresidential maintenance and repair,237210,Land Subdivision,237210,Land Subdivision
+230301,Nonresidential maintenance and repair,237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction"
+230301,Nonresidential maintenance and repair,237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction
+230301,Nonresidential maintenance and repair,238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors
+230301,Nonresidential maintenance and repair,238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors
+230301,Nonresidential maintenance and repair,238130,Framing Contractors,238130,Framing Contractors
+230301,Nonresidential maintenance and repair,238140,Masonry Contractors,238140,Masonry Contractors
+230301,Nonresidential maintenance and repair,238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors
+230301,Nonresidential maintenance and repair,238160,Roofing Contractors,238160,Roofing Contractors
+230301,Nonresidential maintenance and repair,238170,Siding Contractors,238170,Siding Contractors
+230301,Nonresidential maintenance and repair,238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors"
+230301,Nonresidential maintenance and repair,238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors
+230301,Nonresidential maintenance and repair,238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors"
+230301,Nonresidential maintenance and repair,238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors
+230301,Nonresidential maintenance and repair,238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors
+230301,Nonresidential maintenance and repair,238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors
+230301,Nonresidential maintenance and repair,238330,Flooring Contractors,238330,Flooring Contractors
+230301,Nonresidential maintenance and repair,238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors
+230301,Nonresidential maintenance and repair,238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors
+230301,Nonresidential maintenance and repair,238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors
+230301,Nonresidential maintenance and repair,238910,Site Preparation Contractors,238910,Site Preparation Contractors
+230301,Nonresidential maintenance and repair,238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors
+230302,Residential maintenance and repair,236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders)
+230302,Residential maintenance and repair,236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders)
+230302,Residential maintenance and repair,236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders
+230302,Residential maintenance and repair,236118,Residential Remodelers,236118,Residential Remodelers
+230302,Residential maintenance and repair,236210,Industrial Building Construction,236210,Industrial Building Construction
+230302,Residential maintenance and repair,236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction
+230302,Residential maintenance and repair,237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction
+230302,Residential maintenance and repair,237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+230302,Residential maintenance and repair,237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction
+230302,Residential maintenance and repair,237210,Land Subdivision,237210,Land Subdivision
+230302,Residential maintenance and repair,237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction"
+230302,Residential maintenance and repair,237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction
+230302,Residential maintenance and repair,238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors
+230302,Residential maintenance and repair,238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors
+230302,Residential maintenance and repair,238130,Framing Contractors,238130,Framing Contractors
+230302,Residential maintenance and repair,238140,Masonry Contractors,238140,Masonry Contractors
+230302,Residential maintenance and repair,238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors
+230302,Residential maintenance and repair,238160,Roofing Contractors,238160,Roofing Contractors
+230302,Residential maintenance and repair,238170,Siding Contractors,238170,Siding Contractors
+230302,Residential maintenance and repair,238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors"
+230302,Residential maintenance and repair,238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors
+230302,Residential maintenance and repair,238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors"
+230302,Residential maintenance and repair,238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors
+230302,Residential maintenance and repair,238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors
+230302,Residential maintenance and repair,238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors
+230302,Residential maintenance and repair,238330,Flooring Contractors,238330,Flooring Contractors
+230302,Residential maintenance and repair,238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors
+230302,Residential maintenance and repair,238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors
+230302,Residential maintenance and repair,238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors
+230302,Residential maintenance and repair,238910,Site Preparation Contractors,238910,Site Preparation Contractors
+230302,Residential maintenance and repair,238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors
+233210,Health care structures,236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders)
+233210,Health care structures,236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders)
+233210,Health care structures,236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders
+233210,Health care structures,236118,Residential Remodelers,236118,Residential Remodelers
+233210,Health care structures,236210,Industrial Building Construction,236210,Industrial Building Construction
+233210,Health care structures,236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction
+233210,Health care structures,237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction
+233210,Health care structures,237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+233210,Health care structures,237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction
+233210,Health care structures,237210,Land Subdivision,237210,Land Subdivision
+233210,Health care structures,237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction"
+233210,Health care structures,237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction
+233210,Health care structures,238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors
+233210,Health care structures,238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors
+233210,Health care structures,238130,Framing Contractors,238130,Framing Contractors
+233210,Health care structures,238140,Masonry Contractors,238140,Masonry Contractors
+233210,Health care structures,238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors
+233210,Health care structures,238160,Roofing Contractors,238160,Roofing Contractors
+233210,Health care structures,238170,Siding Contractors,238170,Siding Contractors
+233210,Health care structures,238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors"
+233210,Health care structures,238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors
+233210,Health care structures,238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors"
+233210,Health care structures,238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors
+233210,Health care structures,238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors
+233210,Health care structures,238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors
+233210,Health care structures,238330,Flooring Contractors,238330,Flooring Contractors
+233210,Health care structures,238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors
+233210,Health care structures,238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors
+233210,Health care structures,238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors
+233210,Health care structures,238910,Site Preparation Contractors,238910,Site Preparation Contractors
+233210,Health care structures,238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors
+233230,Manufacturing structures,236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders)
+233230,Manufacturing structures,236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders)
+233230,Manufacturing structures,236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders
+233230,Manufacturing structures,236118,Residential Remodelers,236118,Residential Remodelers
+233230,Manufacturing structures,236210,Industrial Building Construction,236210,Industrial Building Construction
+233230,Manufacturing structures,236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction
+233230,Manufacturing structures,237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction
+233230,Manufacturing structures,237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+233230,Manufacturing structures,237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction
+233230,Manufacturing structures,237210,Land Subdivision,237210,Land Subdivision
+233230,Manufacturing structures,237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction"
+233230,Manufacturing structures,237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction
+233230,Manufacturing structures,238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors
+233230,Manufacturing structures,238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors
+233230,Manufacturing structures,238130,Framing Contractors,238130,Framing Contractors
+233230,Manufacturing structures,238140,Masonry Contractors,238140,Masonry Contractors
+233230,Manufacturing structures,238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors
+233230,Manufacturing structures,238160,Roofing Contractors,238160,Roofing Contractors
+233230,Manufacturing structures,238170,Siding Contractors,238170,Siding Contractors
+233230,Manufacturing structures,238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors"
+233230,Manufacturing structures,238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors
+233230,Manufacturing structures,238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors"
+233230,Manufacturing structures,238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors
+233230,Manufacturing structures,238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors
+233230,Manufacturing structures,238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors
+233230,Manufacturing structures,238330,Flooring Contractors,238330,Flooring Contractors
+233230,Manufacturing structures,238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors
+233230,Manufacturing structures,238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors
+233230,Manufacturing structures,238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors
+233230,Manufacturing structures,238910,Site Preparation Contractors,238910,Site Preparation Contractors
+233230,Manufacturing structures,238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors
+233240,Power and communication structures,236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders)
+233240,Power and communication structures,236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders)
+233240,Power and communication structures,236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders
+233240,Power and communication structures,236118,Residential Remodelers,236118,Residential Remodelers
+233240,Power and communication structures,236210,Industrial Building Construction,236210,Industrial Building Construction
+233240,Power and communication structures,236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction
+233240,Power and communication structures,237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction
+233240,Power and communication structures,237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+233240,Power and communication structures,237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction
+233240,Power and communication structures,237210,Land Subdivision,237210,Land Subdivision
+233240,Power and communication structures,237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction"
+233240,Power and communication structures,237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction
+233240,Power and communication structures,238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors
+233240,Power and communication structures,238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors
+233240,Power and communication structures,238130,Framing Contractors,238130,Framing Contractors
+233240,Power and communication structures,238140,Masonry Contractors,238140,Masonry Contractors
+233240,Power and communication structures,238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors
+233240,Power and communication structures,238160,Roofing Contractors,238160,Roofing Contractors
+233240,Power and communication structures,238170,Siding Contractors,238170,Siding Contractors
+233240,Power and communication structures,238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors"
+233240,Power and communication structures,238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors
+233240,Power and communication structures,238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors"
+233240,Power and communication structures,238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors
+233240,Power and communication structures,238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors
+233240,Power and communication structures,238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors
+233240,Power and communication structures,238330,Flooring Contractors,238330,Flooring Contractors
+233240,Power and communication structures,238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors
+233240,Power and communication structures,238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors
+233240,Power and communication structures,238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors
+233240,Power and communication structures,238910,Site Preparation Contractors,238910,Site Preparation Contractors
+233240,Power and communication structures,238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors
+233262,Educational and vocational structures,236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders)
+233262,Educational and vocational structures,236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders)
+233262,Educational and vocational structures,236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders
+233262,Educational and vocational structures,236118,Residential Remodelers,236118,Residential Remodelers
+233262,Educational and vocational structures,236210,Industrial Building Construction,236210,Industrial Building Construction
+233262,Educational and vocational structures,236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction
+233262,Educational and vocational structures,237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction
+233262,Educational and vocational structures,237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+233262,Educational and vocational structures,237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction
+233262,Educational and vocational structures,237210,Land Subdivision,237210,Land Subdivision
+233262,Educational and vocational structures,237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction"
+233262,Educational and vocational structures,237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction
+233262,Educational and vocational structures,238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors
+233262,Educational and vocational structures,238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors
+233262,Educational and vocational structures,238130,Framing Contractors,238130,Framing Contractors
+233262,Educational and vocational structures,238140,Masonry Contractors,238140,Masonry Contractors
+233262,Educational and vocational structures,238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors
+233262,Educational and vocational structures,238160,Roofing Contractors,238160,Roofing Contractors
+233262,Educational and vocational structures,238170,Siding Contractors,238170,Siding Contractors
+233262,Educational and vocational structures,238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors"
+233262,Educational and vocational structures,238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors
+233262,Educational and vocational structures,238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors"
+233262,Educational and vocational structures,238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors
+233262,Educational and vocational structures,238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors
+233262,Educational and vocational structures,238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors
+233262,Educational and vocational structures,238330,Flooring Contractors,238330,Flooring Contractors
+233262,Educational and vocational structures,238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors
+233262,Educational and vocational structures,238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors
+233262,Educational and vocational structures,238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors
+233262,Educational and vocational structures,238910,Site Preparation Contractors,238910,Site Preparation Contractors
+233262,Educational and vocational structures,238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors
+2332A0,Office and commercial structures,236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders)
+2332A0,Office and commercial structures,236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders)
+2332A0,Office and commercial structures,236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders
+2332A0,Office and commercial structures,236118,Residential Remodelers,236118,Residential Remodelers
+2332A0,Office and commercial structures,236210,Industrial Building Construction,236210,Industrial Building Construction
+2332A0,Office and commercial structures,236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction
+2332A0,Office and commercial structures,237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction
+2332A0,Office and commercial structures,237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+2332A0,Office and commercial structures,237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction
+2332A0,Office and commercial structures,237210,Land Subdivision,237210,Land Subdivision
+2332A0,Office and commercial structures,237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction"
+2332A0,Office and commercial structures,237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction
+2332A0,Office and commercial structures,238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors
+2332A0,Office and commercial structures,238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors
+2332A0,Office and commercial structures,238130,Framing Contractors,238130,Framing Contractors
+2332A0,Office and commercial structures,238140,Masonry Contractors,238140,Masonry Contractors
+2332A0,Office and commercial structures,238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors
+2332A0,Office and commercial structures,238160,Roofing Contractors,238160,Roofing Contractors
+2332A0,Office and commercial structures,238170,Siding Contractors,238170,Siding Contractors
+2332A0,Office and commercial structures,238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors"
+2332A0,Office and commercial structures,238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors
+2332A0,Office and commercial structures,238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors"
+2332A0,Office and commercial structures,238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors
+2332A0,Office and commercial structures,238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors
+2332A0,Office and commercial structures,238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors
+2332A0,Office and commercial structures,238330,Flooring Contractors,238330,Flooring Contractors
+2332A0,Office and commercial structures,238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors
+2332A0,Office and commercial structures,238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors
+2332A0,Office and commercial structures,238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors
+2332A0,Office and commercial structures,238910,Site Preparation Contractors,238910,Site Preparation Contractors
+2332A0,Office and commercial structures,238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors
+2332C0,Transportation structures and highways and streets,236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders)
+2332C0,Transportation structures and highways and streets,236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders)
+2332C0,Transportation structures and highways and streets,236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders
+2332C0,Transportation structures and highways and streets,236118,Residential Remodelers,236118,Residential Remodelers
+2332C0,Transportation structures and highways and streets,236210,Industrial Building Construction,236210,Industrial Building Construction
+2332C0,Transportation structures and highways and streets,236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction
+2332C0,Transportation structures and highways and streets,237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction
+2332C0,Transportation structures and highways and streets,237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+2332C0,Transportation structures and highways and streets,237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction
+2332C0,Transportation structures and highways and streets,237210,Land Subdivision,237210,Land Subdivision
+2332C0,Transportation structures and highways and streets,237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction"
+2332C0,Transportation structures and highways and streets,237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction
+2332C0,Transportation structures and highways and streets,238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors
+2332C0,Transportation structures and highways and streets,238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors
+2332C0,Transportation structures and highways and streets,238130,Framing Contractors,238130,Framing Contractors
+2332C0,Transportation structures and highways and streets,238140,Masonry Contractors,238140,Masonry Contractors
+2332C0,Transportation structures and highways and streets,238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors
+2332C0,Transportation structures and highways and streets,238160,Roofing Contractors,238160,Roofing Contractors
+2332C0,Transportation structures and highways and streets,238170,Siding Contractors,238170,Siding Contractors
+2332C0,Transportation structures and highways and streets,238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors"
+2332C0,Transportation structures and highways and streets,238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors
+2332C0,Transportation structures and highways and streets,238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors"
+2332C0,Transportation structures and highways and streets,238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors
+2332C0,Transportation structures and highways and streets,238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors
+2332C0,Transportation structures and highways and streets,238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors
+2332C0,Transportation structures and highways and streets,238330,Flooring Contractors,238330,Flooring Contractors
+2332C0,Transportation structures and highways and streets,238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors
+2332C0,Transportation structures and highways and streets,238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors
+2332C0,Transportation structures and highways and streets,238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors
+2332C0,Transportation structures and highways and streets,238910,Site Preparation Contractors,238910,Site Preparation Contractors
+2332C0,Transportation structures and highways and streets,238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors
+2332D0,Other nonresidential structures,236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders)
+2332D0,Other nonresidential structures,236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders)
+2332D0,Other nonresidential structures,236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders
+2332D0,Other nonresidential structures,236118,Residential Remodelers,236118,Residential Remodelers
+2332D0,Other nonresidential structures,236210,Industrial Building Construction,236210,Industrial Building Construction
+2332D0,Other nonresidential structures,236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction
+2332D0,Other nonresidential structures,237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction
+2332D0,Other nonresidential structures,237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+2332D0,Other nonresidential structures,237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction
+2332D0,Other nonresidential structures,237210,Land Subdivision,237210,Land Subdivision
+2332D0,Other nonresidential structures,237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction"
+2332D0,Other nonresidential structures,237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction
+2332D0,Other nonresidential structures,238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors
+2332D0,Other nonresidential structures,238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors
+2332D0,Other nonresidential structures,238130,Framing Contractors,238130,Framing Contractors
+2332D0,Other nonresidential structures,238140,Masonry Contractors,238140,Masonry Contractors
+2332D0,Other nonresidential structures,238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors
+2332D0,Other nonresidential structures,238160,Roofing Contractors,238160,Roofing Contractors
+2332D0,Other nonresidential structures,238170,Siding Contractors,238170,Siding Contractors
+2332D0,Other nonresidential structures,238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors"
+2332D0,Other nonresidential structures,238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors
+2332D0,Other nonresidential structures,238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors"
+2332D0,Other nonresidential structures,238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors
+2332D0,Other nonresidential structures,238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors
+2332D0,Other nonresidential structures,238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors
+2332D0,Other nonresidential structures,238330,Flooring Contractors,238330,Flooring Contractors
+2332D0,Other nonresidential structures,238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors
+2332D0,Other nonresidential structures,238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors
+2332D0,Other nonresidential structures,238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors
+2332D0,Other nonresidential structures,238910,Site Preparation Contractors,238910,Site Preparation Contractors
+2332D0,Other nonresidential structures,238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors
+233411,Single-family residential structures,236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders)
+233411,Single-family residential structures,236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders)
+233411,Single-family residential structures,236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders
+233411,Single-family residential structures,236118,Residential Remodelers,236118,Residential Remodelers
+233411,Single-family residential structures,236210,Industrial Building Construction,236210,Industrial Building Construction
+233411,Single-family residential structures,236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction
+233411,Single-family residential structures,237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction
+233411,Single-family residential structures,237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+233411,Single-family residential structures,237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction
+233411,Single-family residential structures,237210,Land Subdivision,237210,Land Subdivision
+233411,Single-family residential structures,237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction"
+233411,Single-family residential structures,237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction
+233411,Single-family residential structures,238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors
+233411,Single-family residential structures,238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors
+233411,Single-family residential structures,238130,Framing Contractors,238130,Framing Contractors
+233411,Single-family residential structures,238140,Masonry Contractors,238140,Masonry Contractors
+233411,Single-family residential structures,238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors
+233411,Single-family residential structures,238160,Roofing Contractors,238160,Roofing Contractors
+233411,Single-family residential structures,238170,Siding Contractors,238170,Siding Contractors
+233411,Single-family residential structures,238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors"
+233411,Single-family residential structures,238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors
+233411,Single-family residential structures,238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors"
+233411,Single-family residential structures,238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors
+233411,Single-family residential structures,238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors
+233411,Single-family residential structures,238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors
+233411,Single-family residential structures,238330,Flooring Contractors,238330,Flooring Contractors
+233411,Single-family residential structures,238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors
+233411,Single-family residential structures,238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors
+233411,Single-family residential structures,238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors
+233411,Single-family residential structures,238910,Site Preparation Contractors,238910,Site Preparation Contractors
+233411,Single-family residential structures,238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors
+233412,Multifamily residential structures,236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders)
+233412,Multifamily residential structures,236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders)
+233412,Multifamily residential structures,236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders
+233412,Multifamily residential structures,236118,Residential Remodelers,236118,Residential Remodelers
+233412,Multifamily residential structures,236210,Industrial Building Construction,236210,Industrial Building Construction
+233412,Multifamily residential structures,236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction
+233412,Multifamily residential structures,237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction
+233412,Multifamily residential structures,237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+233412,Multifamily residential structures,237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction
+233412,Multifamily residential structures,237210,Land Subdivision,237210,Land Subdivision
+233412,Multifamily residential structures,237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction"
+233412,Multifamily residential structures,237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction
+233412,Multifamily residential structures,238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors
+233412,Multifamily residential structures,238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors
+233412,Multifamily residential structures,238130,Framing Contractors,238130,Framing Contractors
+233412,Multifamily residential structures,238140,Masonry Contractors,238140,Masonry Contractors
+233412,Multifamily residential structures,238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors
+233412,Multifamily residential structures,238160,Roofing Contractors,238160,Roofing Contractors
+233412,Multifamily residential structures,238170,Siding Contractors,238170,Siding Contractors
+233412,Multifamily residential structures,238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors"
+233412,Multifamily residential structures,238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors
+233412,Multifamily residential structures,238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors"
+233412,Multifamily residential structures,238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors
+233412,Multifamily residential structures,238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors
+233412,Multifamily residential structures,238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors
+233412,Multifamily residential structures,238330,Flooring Contractors,238330,Flooring Contractors
+233412,Multifamily residential structures,238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors
+233412,Multifamily residential structures,238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors
+233412,Multifamily residential structures,238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors
+233412,Multifamily residential structures,238910,Site Preparation Contractors,238910,Site Preparation Contractors
+233412,Multifamily residential structures,238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors
+2334A0,Other residential structures,236115,New Single-Family Housing Construction (except For-Sale Builders),236115,New Single-Family Housing Construction (except For-Sale Builders)
+2334A0,Other residential structures,236116,New Multifamily Housing Construction (except For-Sale Builders),236116,New Multifamily Housing Construction (except For-Sale Builders)
+2334A0,Other residential structures,236117,New Housing For-Sale Builders,236117,New Housing For-Sale Builders
+2334A0,Other residential structures,236118,Residential Remodelers,236118,Residential Remodelers
+2334A0,Other residential structures,236210,Industrial Building Construction,236210,Industrial Building Construction
+2334A0,Other residential structures,236220,Commercial and Institutional Building Construction,236220,Commercial and Institutional Building Construction
+2334A0,Other residential structures,237110,Water and Sewer Line and Related Structures Construction,237110,Water and Sewer Line and Related Structures Construction
+2334A0,Other residential structures,237120,Oil and Gas Pipeline and Related Structures Construction,237120,Oil and Gas Pipeline and Related Structures Construction
+2334A0,Other residential structures,237130,Power and Communication Line and Related Structures Construction,237130,Power and Communication Line and Related Structures Construction
+2334A0,Other residential structures,237210,Land Subdivision,237210,Land Subdivision
+2334A0,Other residential structures,237310,"Highway, Street, and Bridge Construction",237310,"Highway, Street, and Bridge Construction"
+2334A0,Other residential structures,237990,Other Heavy and Civil Engineering Construction,237990,Other Heavy and Civil Engineering Construction
+2334A0,Other residential structures,238110,Poured Concrete Foundation and Structure Contractors,238110,Poured Concrete Foundation and Structure Contractors
+2334A0,Other residential structures,238120,Structural Steel and Precast Concrete Contractors,238120,Structural Steel and Precast Concrete Contractors
+2334A0,Other residential structures,238130,Framing Contractors,238130,Framing Contractors
+2334A0,Other residential structures,238140,Masonry Contractors,238140,Masonry Contractors
+2334A0,Other residential structures,238150,Glass and Glazing Contractors,238150,Glass and Glazing Contractors
+2334A0,Other residential structures,238160,Roofing Contractors,238160,Roofing Contractors
+2334A0,Other residential structures,238170,Siding Contractors,238170,Siding Contractors
+2334A0,Other residential structures,238190,"Other Foundation, Structure, and Building Exterior Contractors",238190,"Other Foundation, Structure, and Building Exterior Contractors"
+2334A0,Other residential structures,238210,Electrical Contractors and Other Wiring Installation Contractors,238210,Electrical Contractors and Other Wiring Installation Contractors
+2334A0,Other residential structures,238220,"Plumbing, Heating, and Air-Conditioning Contractors",238220,"Plumbing, Heating, and Air-Conditioning Contractors"
+2334A0,Other residential structures,238290,Other Building Equipment Contractors,238290,Other Building Equipment Contractors
+2334A0,Other residential structures,238310,Drywall and Insulation Contractors,238310,Drywall and Insulation Contractors
+2334A0,Other residential structures,238320,Painting and Wall Covering Contractors,238320,Painting and Wall Covering Contractors
+2334A0,Other residential structures,238330,Flooring Contractors,238330,Flooring Contractors
+2334A0,Other residential structures,238340,Tile and Terrazzo Contractors,238340,Tile and Terrazzo Contractors
+2334A0,Other residential structures,238350,Finish Carpentry Contractors,238350,Finish Carpentry Contractors
+2334A0,Other residential structures,238390,Other Building Finishing Contractors,238390,Other Building Finishing Contractors
+2334A0,Other residential structures,238910,Site Preparation Contractors,238910,Site Preparation Contractors
+2334A0,Other residential structures,238990,All Other Specialty Trade Contractors,238990,All Other Specialty Trade Contractors
+311111,Dog and cat food manufacturing,311111,Dog and Cat Food Manufacturing,311111,Dog and Cat Food Manufacturing
+311119,Other animal food manufacturing,311119,Other Animal Food Manufacturing,311119,Other Animal Food Manufacturing
+311210,Flour milling and malt manufacturing,311211,Flour Milling,311211,Flour Milling
+311210,Flour milling and malt manufacturing,311212,Rice Milling,311212,Rice Milling
+311210,Flour milling and malt manufacturing,311213,Malt Manufacturing,311213,Malt Manufacturing
+311221,Wet corn milling,311221,Wet Corn Milling,311221,Wet Corn Milling
+311224,Soybean and other oilseed processing,311224,Soybean and Other Oilseed Processing,311224,Soybean and Other Oilseed Processing
+311225,Fats and oils refining and blending,311225,Fats and Oils Refining and Blending,311225,Fats and Oils Refining and Blending
+311230,Breakfast cereal manufacturing,311230,Breakfast Cereal Manufacturing,311230,Breakfast Cereal Manufacturing
+311300,Sugar and confectionery product manufacturing,311313,Beet Sugar Manufacturing,311313,Beet Sugar Manufacturing
+311300,Sugar and confectionery product manufacturing,311314,Cane Sugar Manufacturing,311314,Cane Sugar Manufacturing
+311300,Sugar and confectionery product manufacturing,311340,Nonchocolate Confectionery Manufacturing,311340,Nonchocolate Confectionery Manufacturing
+311300,Sugar and confectionery product manufacturing,311351,Chocolate and Confectionery Manufacturing from Cacao Beans,311351,Chocolate and Confectionery Manufacturing from Cacao Beans
+311300,Sugar and confectionery product manufacturing,311352,Confectionery Manufacturing from Purchased Chocolate,311352,Confectionery Manufacturing from Purchased Chocolate
+311410,Frozen food manufacturing,311411,"Frozen Fruit, Juice, and Vegetable Manufacturing",311411,"Frozen Fruit, Juice, and Vegetable Manufacturing"
+311410,Frozen food manufacturing,311412,Frozen Specialty Food Manufacturing,311412,Frozen Specialty Food Manufacturing
+311420,"Fruit and vegetable canning, pickling, and drying",311421,Fruit and Vegetable Canning,311421,Fruit and Vegetable Canning
+311420,"Fruit and vegetable canning, pickling, and drying",311422,Specialty Canning,311422,Specialty Canning
+311420,"Fruit and vegetable canning, pickling, and drying",311423,Dried and Dehydrated Food Manufacturing,311423,Dried and Dehydrated Food Manufacturing
+311513,Cheese manufacturing,311513,Cheese Manufacturing,311513,Cheese Manufacturing
+311514,"Dry, condensed, and evaporated dairy product manufacturing",311514,"Dry, Condensed, and Evaporated Dairy Product Manufacturing",311514,"Dry, Condensed, and Evaporated Dairy Product Manufacturing"
+31151A,Fluid milk and butter manufacturing,311511,Fluid Milk Manufacturing,311511,Fluid Milk Manufacturing
+31151A,Fluid milk and butter manufacturing,311512,Creamery Butter Manufacturing,311512,Creamery Butter Manufacturing
+311520,Ice cream and frozen dessert manufacturing,311520,Ice Cream and Frozen Dessert Manufacturing,311520,Ice Cream and Frozen Dessert Manufacturing
+311615,Poultry processing,311615,Poultry Processing,311615,Poultry Processing
+31161A,"Animal (except poultry) slaughtering, rendering, and processing",311611,Animal (except Poultry) Slaughtering,311611,Animal (except Poultry) Slaughtering
+31161A,"Animal (except poultry) slaughtering, rendering, and processing",311612,Meat Processed from Carcasses,311612,Meat Processed from Carcasses
+31161A,"Animal (except poultry) slaughtering, rendering, and processing",311613,Rendering and Meat Byproduct Processing,311613,Rendering and Meat Byproduct Processing
+311700,Seafood product preparation and packaging,311710,Seafood Product Preparation and Packaging,311710,Seafood Product Preparation and Packaging
+311810,Bread and bakery product manufacturing,311811,Retail Bakeries,311811,Retail Bakeries
+311810,Bread and bakery product manufacturing,311812,Commercial Bakeries,311812,Commercial Bakeries
+311810,Bread and bakery product manufacturing,311813,"Frozen Cakes, Pies, and Other Pastries Manufacturing",311813,"Frozen Cakes, Pies, and Other Pastries Manufacturing"
+3118A0,"Cookie, cracker, pasta, and tortilla manufacturing",311821,Cookie and Cracker Manufacturing,311821,Cookie and Cracker Manufacturing
+3118A0,"Cookie, cracker, pasta, and tortilla manufacturing",311824,"Dry Pasta, Dough, and Flour Mixes Manufacturing from Purchased Flour",311824,"Dry Pasta, Dough, and Flour Mixes Manufacturing from Purchased Flour"
+3118A0,"Cookie, cracker, pasta, and tortilla manufacturing",311830,Tortilla Manufacturing,311830,Tortilla Manufacturing
+311910,Snack food manufacturing,311911,Roasted Nuts and Peanut Butter Manufacturing,311911,Roasted Nuts and Peanut Butter Manufacturing
+311910,Snack food manufacturing,311919,Other Snack Food Manufacturing,311919,Other Snack Food Manufacturing
+311920,Coffee and tea manufacturing,311920,Coffee and Tea Manufacturing,311920,Coffee and Tea Manufacturing
+311930,Flavoring syrup and concentrate manufacturing,311930,Flavoring Syrup and Concentrate Manufacturing,311930,Flavoring Syrup and Concentrate Manufacturing
+311940,Seasoning and dressing manufacturing,311941,"Mayonnaise, Dressing, and Other Prepared Sauce Manufacturing",311941,"Mayonnaise, Dressing, and Other Prepared Sauce Manufacturing"
+311940,Seasoning and dressing manufacturing,311942,Spice and Extract Manufacturing,311942,Spice and Extract Manufacturing
+311990,All other food manufacturing,311991,Perishable Prepared Food Manufacturing,311991,Perishable Prepared Food Manufacturing
+311990,All other food manufacturing,311999,All Other Miscellaneous Food Manufacturing,311999,All Other Miscellaneous Food Manufacturing
+312110,Soft drink and ice manufacturing,312111,Soft Drink Manufacturing,312111,Soft Drink Manufacturing
+312110,Soft drink and ice manufacturing,312112,Bottled Water Manufacturing,312112,Bottled Water Manufacturing
+312110,Soft drink and ice manufacturing,312113,Ice Manufacturing,312113,Ice Manufacturing
+312120,Breweries,312120,Breweries,312120,Breweries
+312130,Wineries,312130,Wineries,312130,Wineries
+312140,Distilleries,312140,Distilleries,312140,Distilleries
+312200,Tobacco manufacturing,312230,Tobacco Manufacturing,312230,Tobacco Manufacturing
+313100,"Fiber, yarn, and thread mills",313110,"Fiber, Yarn, and Thread Mills",313110,"Fiber, Yarn, and Thread Mills"
+313200,Fabric mills,313210,Broadwoven Fabric Mills,313210,Broadwoven Fabric Mills
+313200,Fabric mills,313220,Narrow Fabric Mills and Schiffli Machine Embroidery,313220,Narrow Fabric Mills and Schiffli Machine Embroidery
+313200,Fabric mills,313230,Nonwoven Fabric Mills,313230,Nonwoven Fabric Mills
+313200,Fabric mills,313240,Knit Fabric Mills,313240,Knit Fabric Mills
+313300,Textile and fabric finishing and fabric coating mills,313310,Textile and Fabric Finishing Mills,313310,Textile and Fabric Finishing Mills
+313300,Textile and fabric finishing and fabric coating mills,313320,Fabric Coating Mills,313320,Fabric Coating Mills
+314110,Carpet and rug mills,314110,Carpet and Rug Mills,314110,Carpet and Rug Mills
+314120,Curtain and linen mills,314120,Curtain and Linen Mills,314120,Curtain and Linen Mills
+314900,Other textile product mills,314910,Textile Bag and Canvas Mills,314910,Textile Bag and Canvas Mills
+314900,Other textile product mills,314994,"Rope, Cordage, Twine, Tire Cord, and Tire Fabric Mills",314994,"Rope, Cordage, Twine, Tire Cord, and Tire Fabric Mills"
+314900,Other textile product mills,314999,All Other Miscellaneous Textile Product Mills,314999,All Other Miscellaneous Textile Product Mills
+315000,Apparel manufacturing,315110,Hosiery and Sock Mills,315110,Hosiery and Sock Mills
+315000,Apparel manufacturing,315190,Other Apparel Knitting Mills,315190,Other Apparel Knitting Mills
+315000,Apparel manufacturing,315210,Cut and Sew Apparel Contractors,315210,Cut and Sew Apparel Contractors
+315000,Apparel manufacturing,315220,Men's and Boys' Cut and Sew Apparel Manufacturing,315220,Men's and Boys' Cut and Sew Apparel Manufacturing
+315000,Apparel manufacturing,315240,"Women's, Girls', and Infants' Cut and Sew Apparel Manufacturing",315240,"Women's, Girls', and Infants' Cut and Sew Apparel Manufacturing"
+315000,Apparel manufacturing,315280,Other Cut and Sew Apparel Manufacturing,315280,Other Cut and Sew Apparel Manufacturing
+315000,Apparel manufacturing,315990,Apparel Accessories and Other Apparel Manufacturing,315990,Apparel Accessories and Other Apparel Manufacturing
+316000,Leather and allied product manufacturing,316110,Leather and Hide Tanning and Finishing,316110,Leather and Hide Tanning and Finishing
+316000,Leather and allied product manufacturing,316210,Footwear Manufacturing,316210,Footwear Manufacturing
+316000,Leather and allied product manufacturing,316992,Women's Handbag and Purse Manufacturing,316992,Women's Handbag and Purse Manufacturing
+316000,Leather and allied product manufacturing,316998,All Other Leather Good and Allied Product Manufacturing,316998,All Other Leather Good and Allied Product Manufacturing
+321100,Sawmills and wood preservation,321113,Sawmills,321113,Sawmills
+321100,Sawmills and wood preservation,321114,Wood Preservation,321114,Wood Preservation
+321200,"Veneer, plywood, and engineered wood product manufacturing",321211,Hardwood Veneer and Plywood Manufacturing,321211,Hardwood Veneer and Plywood Manufacturing
+321200,"Veneer, plywood, and engineered wood product manufacturing",321212,Softwood Veneer and Plywood Manufacturing,321212,Softwood Veneer and Plywood Manufacturing
+321200,"Veneer, plywood, and engineered wood product manufacturing",321213,Engineered Wood Member (except Truss) Manufacturing,321213,Engineered Wood Member (except Truss) Manufacturing
+321200,"Veneer, plywood, and engineered wood product manufacturing",321214,Truss Manufacturing,321214,Truss Manufacturing
+321200,"Veneer, plywood, and engineered wood product manufacturing",321219,Reconstituted Wood Product Manufacturing,321219,Reconstituted Wood Product Manufacturing
+321910,Millwork,321911,Wood Window and Door Manufacturing,321911,Wood Window and Door Manufacturing
+321910,Millwork,321912,"Cut Stock, Resawing Lumber, and Planing",321912,"Cut Stock, Resawing Lumber, and Planing"
+321910,Millwork,321918,Other Millwork (including Flooring),321918,Other Millwork (including Flooring)
+3219A0,All other wood product manufacturing,321920,Wood Container and Pallet Manufacturing,321920,Wood Container and Pallet Manufacturing
+3219A0,All other wood product manufacturing,321991,Manufactured Home (Mobile Home) Manufacturing,321991,Manufactured Home (Mobile Home) Manufacturing
+3219A0,All other wood product manufacturing,321992,Prefabricated Wood Building Manufacturing,321992,Prefabricated Wood Building Manufacturing
+3219A0,All other wood product manufacturing,321999,All Other Miscellaneous Wood Product Manufacturing,321999,All Other Miscellaneous Wood Product Manufacturing
+322110,Pulp mills,322110,Pulp Mills,322110,Pulp Mills
+322120,Paper mills,322121,Paper (except Newsprint) Mills,322121,Paper (except Newsprint) Mills
+322120,Paper mills,322122,Newsprint Mills,322122,Newsprint Mills
+322130,Paperboard mills,322130,Paperboard Mills,322130,Paperboard Mills
+322210,Paperboard container manufacturing,322211,Corrugated and Solid Fiber Box Manufacturing,322211,Corrugated and Solid Fiber Box Manufacturing
+322210,Paperboard container manufacturing,322212,Folding Paperboard Box Manufacturing,322212,Folding Paperboard Box Manufacturing
+322210,Paperboard container manufacturing,322219,Other Paperboard Container Manufacturing,322219,Other Paperboard Container Manufacturing
+322220,Paper bag and coated and treated paper manufacturing,322220,Paper Bag and Coated and Treated Paper Manufacturing,322220,Paper Bag and Coated and Treated Paper Manufacturing
+322230,Stationery product manufacturing,322230,Stationery Product Manufacturing,322230,Stationery Product Manufacturing
+322291,Sanitary paper product manufacturing,322291,Sanitary Paper Product Manufacturing,322291,Sanitary Paper Product Manufacturing
+322299,All other converted paper product manufacturing,322299,All Other Converted Paper Product Manufacturing,322299,All Other Converted Paper Product Manufacturing
+323110,Printing,323111,Commercial Printing (except Screen and Books),323111,Commercial Printing (except Screen and Books)
+323110,Printing,323113,Commercial Screen Printing,323113,Commercial Screen Printing
+323110,Printing,323117,Books Printing,323117,Books Printing
+323120,Support activities for printing,323120,Support Activites for Printing,323120,Support Activites for Printing
+324110,Petroleum refineries,324110,Petroleum Refineries,324110,Petroleum Refineries
+324121,Asphalt paving mixture and block manufacturing,324121,Asphalt Paving Mixture and Block Manufacturing,324121,Asphalt Paving Mixture and Block Manufacturing
+324122,Asphalt shingle and coating materials manufacturing,324122,Asphalt Shingle and Coating Materials Manufacturing,324122,Asphalt Shingle and Coating Materials Manufacturing
+324190,Other petroleum and coal products manufacturing,324191,Petroleum Lubricating Oil and Grease Manufacturing,324191,Petroleum Lubricating Oil and Grease Manufacturing
+324190,Other petroleum and coal products manufacturing,324199,All Other Petroleum and Coal Products Manufacturing,324199,All Other Petroleum and Coal Products Manufacturing
+325110,Petrochemical manufacturing,325110,Petrochemical Manufacturing,325110,Petrochemical Manufacturing
+325120,Industrial gas manufacturing,325120,Industrial Gas Manufacturing,325120,Industrial Gas Manufacturing
+325130,Synthetic dye and pigment manufacturing,325130,Synthetic Dye and Pigment Manufacturing,325130,Synthetic Dye and Pigment Manufacturing
+325180,Other basic inorganic chemical manufacturing,325180,Other Basic Inorganic Chemical Manufacturing,325180,Other Basic Inorganic Chemical Manufacturing
+325190,Other basic organic chemical manufacturing,325193,Ethyl Alcohol Manufacturing,325193,Ethyl Alcohol Manufacturing
+325190,Other basic organic chemical manufacturing,325194,"Cyclic Crude, Intermediate, and Gum and Wood Chemical Manufacturing",325194,"Cyclic Crude, Intermediate, and Gum and Wood Chemical Manufacturing"
+325190,Other basic organic chemical manufacturing,325199,All Other Basic Organic Chemical Manufacturing,325199,All Other Basic Organic Chemical Manufacturing
+325211,Plastics material and resin manufacturing,325211,Plastics Material and Resin Manufacturing,325211,Plastics Material and Resin Manufacturing
+3252A0,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing,325212,Synthetic Rubber Manufacturing,325212,Synthetic Rubber Manufacturing
+3252A0,Synthetic rubber and artificial and synthetic fibers and filaments manufacturing,325220,Artificial and Synthetic Fibers and Filaments Manufacturing,325220,Artificial and Synthetic Fibers and Filaments Manufacturing
+325310,Fertilizer manufacturing,325311,Nitrogenous Fertilizer Manufacturing,325311,Nitrogenous Fertilizer Manufacturing
+325310,Fertilizer manufacturing,325312,Phosphatic Fertilizer Manufacturing,325312,Phosphatic Fertilizer Manufacturing
+325310,Fertilizer manufacturing,325314,Fertilizer (Mixing Only) Manufacturing,325314,Fertilizer (Mixing Only) Manufacturing
+325320,Pesticide and other agricultural chemical manufacturing,325320,Pesticide and Other Agricultural Chemical Manufacturing,325320,Pesticide and Other Agricultural Chemical Manufacturing
+325411,Medicinal and botanical manufacturing,325411,Medicinal and Botanical Manufacturing,325411,Medicinal and Botanical Manufacturing
+325412,Pharmaceutical preparation manufacturing,325412,Pharmaceutical Preparation Manufacturing,325412,Pharmaceutical Preparation Manufacturing
+325413,In-vitro diagnostic substance manufacturing,325413,In-Vitro Diagnostic Substance Manufacturing,325413,In-Vitro Diagnostic Substance Manufacturing
+325414,Biological product (except diagnostic) manufacturing,325414,Biological Product (except Diagnostic) Manufacturing,325414,Biological Product (except Diagnostic) Manufacturing
+325510,Paint and coating manufacturing,325510,Paint and Coating Manufacturing,325510,Paint and Coating Manufacturing
+325520,Adhesive manufacturing,325520,Adhesive Manufacturing,325520,Adhesive Manufacturing
+325610,Soap and cleaning compound manufacturing,325611,Soap and Other Detergent Manufacturing,325611,Soap and Other Detergent Manufacturing
+325610,Soap and cleaning compound manufacturing,325612,Polish and Other Sanitation Good Manufacturing,325612,Polish and Other Sanitation Good Manufacturing
+325610,Soap and cleaning compound manufacturing,325613,Surface Active Agent Manufacturing,325613,Surface Active Agent Manufacturing
+325620,Toilet preparation manufacturing,325620,Toilet Preparation Manufacturing,325620,Toilet Preparation Manufacturing
+325910,Printing ink manufacturing,325910,Printing Ink Manufacturing,325910,Printing Ink Manufacturing
+3259A0,All other chemical product and preparation manufacturing,325920,Explosives Manufacturing,325920,Explosives Manufacturing
+3259A0,All other chemical product and preparation manufacturing,325991,Custom Compounding of Purchased Resins,325991,Custom Compounding of Purchased Resins
+3259A0,All other chemical product and preparation manufacturing,325992,"Photographic Film, Paper, Plate, and Chemical Manufacturing",325992,"Photographic Film, Paper, Plate, and Chemical Manufacturing"
+3259A0,All other chemical product and preparation manufacturing,325998,All Other Miscellaneous Chemical Product and Preparation Manufacturing,325998,All Other Miscellaneous Chemical Product and Preparation Manufacturing
+326110,Plastics packaging materials and unlaminated film and sheet manufacturing,326111,Plastics Bag and Pouch Manufacturing,326111,Plastics Bag and Pouch Manufacturing
+326110,Plastics packaging materials and unlaminated film and sheet manufacturing,326112,Plastics Packaging Film and Sheet (including Laminated) Manufacturing,326112,Plastics Packaging Film and Sheet (including Laminated) Manufacturing
+326110,Plastics packaging materials and unlaminated film and sheet manufacturing,326113,Unlaminated Plastics Film and Sheet (except Packaging) Manufacturing,326113,Unlaminated Plastics Film and Sheet (except Packaging) Manufacturing
+326120,"Plastics pipe, pipe fitting, and unlaminated profile shape manufacturing",326121,Unlaminated Plastics Profile Shape Manufacturing,326121,Unlaminated Plastics Profile Shape Manufacturing
+326120,"Plastics pipe, pipe fitting, and unlaminated profile shape manufacturing",326122,Plastics Pipe and Pipe Fitting Manufacturing,326122,Plastics Pipe and Pipe Fitting Manufacturing
+326130,"Laminated plastics plate, sheet (except packaging), and shape manufacturing",326130,"Laminated Plastics Plate, Sheet (except Packaging), and Shape Manufacturing",326130,"Laminated Plastics Plate, Sheet (except Packaging), and Shape Manufacturing"
+326140,Polystyrene foam product manufacturing,326140,Polystyrene Foam Product Manufacturing,326140,Polystyrene Foam Product Manufacturing
+326150,Urethane and other foam product (except polystyrene) manufacturing,326150,Urethane and Other Foam Product (except Polystyrene) Manufacturing,326150,Urethane and Other Foam Product (except Polystyrene) Manufacturing
+326160,Plastics bottle manufacturing,326160,Plastics Bottle Manufacturing,326160,Plastics Bottle Manufacturing
+326190,Other plastics product manufacturing,326191,Plastics Plumbing Fixture Manufacturing,326191,Plastics Plumbing Fixture Manufacturing
+326190,Other plastics product manufacturing,326199,All Other Plastics Product Manufacturing,326199,All Other Plastics Product Manufacturing
+326210,Tire manufacturing,326211,Tire Manufacturing (except Retreading),326211,Tire Manufacturing (except Retreading)
+326210,Tire manufacturing,326212,Tire Retreading,326212,Tire Retreading
+326220,Rubber and plastics hoses and belting manufacturing,326220,Rubber and Plastics Hoses and Belting Manufacturing,326220,Rubber and Plastics Hoses and Belting Manufacturing
+326290,Other rubber product manufacturing,326291,Rubber Product Manufacturing for Mechanical Use,326291,Rubber Product Manufacturing for Mechanical Use
+326290,Other rubber product manufacturing,326299,All Other Rubber Product Manufacturing,326299,All Other Rubber Product Manufacturing
+327100,Clay product and refractory manufacturing,327110,"Pottery, Ceramics, and Plumbing Fixture Manufacturing",327110,"Pottery, Ceramics, and Plumbing Fixture Manufacturing"
+327100,Clay product and refractory manufacturing,327120,Clay Building Material and Refractories Manufacturing,327120,Clay Building Material and Refractories Manufacturing
+327200,Glass and glass product manufacturing,327211,Flat Glass Manufacturing,327211,Flat Glass Manufacturing
+327200,Glass and glass product manufacturing,327212,Other Pressed and Blown Glass and Glassware Manufacturing,327212,Other Pressed and Blown Glass and Glassware Manufacturing
+327200,Glass and glass product manufacturing,327213,Glass Container Manufacturing,327213,Glass Container Manufacturing
+327200,Glass and glass product manufacturing,327215,Glass Product Manufacturing Made of Purchased Glass,327215,Glass Product Manufacturing Made of Purchased Glass
+327310,Cement manufacturing,327310,Cement Manufacturing,327310,Cement Manufacturing
+327320,Ready-mix concrete manufacturing,327320,Ready-Mix Concrete Manufacturing,327320,Ready-Mix Concrete Manufacturing
+327330,"Concrete pipe, brick, and block manufacturing",327331,Concrete Block and Brick Manufacturing,327331,Concrete Block and Brick Manufacturing
+327330,"Concrete pipe, brick, and block manufacturing",327332,Concrete Pipe Manufacturing,327332,Concrete Pipe Manufacturing
+327390,Other concrete product manufacturing,327390,Other Concrete Product Manufacturing,327390,Other Concrete Product Manufacturing
+327400,Lime and gypsum product manufacturing,327410,Lime Manufacturing,327410,Lime Manufacturing
+327400,Lime and gypsum product manufacturing,327420,Gypsum Product Manufacturing,327420,Gypsum Product Manufacturing
+327910,Abrasive product manufacturing,327910,Abrasive Product Manufacturing,327910,Abrasive Product Manufacturing
+327991,Cut stone and stone product manufacturing,327991,Cut Stone and Stone Product Manufacturing,327991,Cut Stone and Stone Product Manufacturing
+327992,Ground or treated mineral and earth manufacturing,327992,Ground or Treated Mineral and Earth Manufacturing,327992,Ground or Treated Mineral and Earth Manufacturing
+327993,Mineral wool manufacturing,327993,Mineral Wool Manufacturing,327993,Mineral Wool Manufacturing
+327999,Miscellaneous nonmetallic mineral products,327999,All Other Miscellaneous Nonmetallic Mineral Product Manufacturing,327999,All Other Miscellaneous Nonmetallic Mineral Product Manufacturing
+331110,Iron and steel mills and ferroalloy manufacturing,331110,Iron and Steel Mills and Ferroalloy Manufacturing,331110,Iron and Steel Mills and Ferroalloy Manufacturing
+331200,Steel product manufacturing from purchased steel,331210,Iron and Steel Pipe and Tube Manufacturing from Purchased Steel,331210,Iron and Steel Pipe and Tube Manufacturing from Purchased Steel
+331200,Steel product manufacturing from purchased steel,331221,Rolled Steel Shape Manufacturing,331221,Rolled Steel Shape Manufacturing
+331200,Steel product manufacturing from purchased steel,331222,Steel Wire Drawing,331222,Steel Wire Drawing
+331313,Alumina refining and primary aluminum production,331313,Alumina Refining and Primary Aluminum Production,331313,Alumina Refining and Primary Aluminum Production
+331314,Secondary smelting and alloying of aluminum,331314,Secondary Smelting and Alloying of Aluminum,331314,Secondary Smelting and Alloying of Aluminum
+33131B,Aluminum product manufacturing from purchased aluminum,331315,"Aluminum Sheet, Plate, and Foil Manufacturing",331315,"Aluminum Sheet, Plate, and Foil Manufacturing"
+33131B,Aluminum product manufacturing from purchased aluminum,331318,"Other Aluminum Rolling, Drawing, and Extruding",331318,"Other Aluminum Rolling, Drawing, and Extruding"
+331410,Nonferrous metal (except aluminum) smelting and refining,331410,Nonferrous Metal (except Aluminum) Smelting and Refining,331410,Nonferrous Metal (except Aluminum) Smelting and Refining
+331420,"Copper rolling, drawing, extruding and alloying",331420,"Copper Rolling, Drawing, Extruding, and Alloying",331420,"Copper Rolling, Drawing, Extruding, and Alloying"
+331490,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying",331491,"Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding",331491,"Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding"
+331490,"Nonferrous metal (except copper and aluminum) rolling, drawing, extruding and alloying",331492,"Secondary Smelting, Refining, and Alloying of Nonferrous Metal (except Copper and Aluminum)",331492,"Secondary Smelting, Refining, and Alloying of Nonferrous Metal (except Copper and Aluminum)"
+331510,Ferrous metal foundries,331511,Iron Foundries,331511,Iron Foundries
+331510,Ferrous metal foundries,331512,Steel Investment Foundries,331512,Steel Investment Foundries
+331510,Ferrous metal foundries,331513,Steel Foundries (except Investment),331513,Steel Foundries (except Investment)
+331520,Nonferrous metal foundries,331523,Nonferrous Metal Die-Casting Foundries,331523,Nonferrous Metal Die-Casting Foundries
+331520,Nonferrous metal foundries,331524,Aluminum Foundries (except Die-Casting),331524,Aluminum Foundries (except Die-Casting)
+331520,Nonferrous metal foundries,331529,Other Nonferrous Metal Foundries (except Die-Casting),331529,Other Nonferrous Metal Foundries (except Die-Casting)
+332114,Custom roll forming,332114,Custom Roll Forming,332114,Custom Roll Forming
+332119,"Metal crown, closure, and other metal stamping (except automotive)",332119,"Metal Crown, Closure, and Other Metal Stamping (except Automotive)",332119,"Metal Crown, Closure, and Other Metal Stamping (except Automotive)"
+33211A,"All other forging, stamping, and sintering",332117,Powder Metallurgy Part Manufacturing,332117,Powder Metallurgy Part Manufacturing
+33211A,"All other forging, stamping, and sintering",332111,Iron and Steel Forging,332111,Iron and Steel Forging
+33211A,"All other forging, stamping, and sintering",332112,Nonferrous Forging,332112,Nonferrous Forging
+332200,Cutlery and handtool manufacturing,332215,"Metal Kitchen Cookware, Utensil, Cutlery, and Flatware (except Precious) Manufacturing",332215,"Metal Kitchen Cookware, Utensil, Cutlery, and Flatware (except Precious) Manufacturing"
+332200,Cutlery and handtool manufacturing,332216,Saw Blade and Handtool Manufacturing,332216,Saw Blade and Handtool Manufacturing
+332310,Plate work and fabricated structural product manufacturing,332311,Prefabricated Metal Building and Component Manufacturing,332311,Prefabricated Metal Building and Component Manufacturing
+332310,Plate work and fabricated structural product manufacturing,332312,Fabricated Structural Metal Manufacturing,332312,Fabricated Structural Metal Manufacturing
+332310,Plate work and fabricated structural product manufacturing,332313,Plate Work Manufacturing,332313,Plate Work Manufacturing
+332320,Ornamental and architectural metal products manufacturing,332321,Metal Window and Door Manufacturing,332321,Metal Window and Door Manufacturing
+332320,Ornamental and architectural metal products manufacturing,332322,Sheet Metal Work Manufacturing,332322,Sheet Metal Work Manufacturing
+332320,Ornamental and architectural metal products manufacturing,332323,Ornamental and Architectural Metal Work Manufacturing,332323,Ornamental and Architectural Metal Work Manufacturing
+332410,Power boiler and heat exchanger manufacturing,332410,Power Boiler and Heat Exchanger Manufacturing,332410,Power Boiler and Heat Exchanger Manufacturing
+332420,Metal tank (heavy gauge) manufacturing,332420,Metal Tank (Heavy Gauge) Manufacturing,332420,Metal Tank (Heavy Gauge) Manufacturing
+332430,"Metal can, box, and other metal container (light gauge) manufacturing",332431,Metal Can Manufacturing,332431,Metal Can Manufacturing
+332430,"Metal can, box, and other metal container (light gauge) manufacturing",332439,Other Metal Container Manufacturing,332439,Other Metal Container Manufacturing
+332500,Hardware manufacturing,332510,Hardware Manufacturing,332510,Hardware Manufacturing
+332600,Spring and wire product manufacturing,332613,Spring Manufacturing,332613,Spring Manufacturing
+332600,Spring and wire product manufacturing,332618,Other Fabricated Wire Product Manufacturing,332618,Other Fabricated Wire Product Manufacturing
+332710,Machine shops,332710,Machine Shops,332710,Machine Shops
+332720,"Turned product and screw, nut, and bolt manufacturing",332721,Precision Turned Product Manufacturing,332721,Precision Turned Product Manufacturing
+332720,"Turned product and screw, nut, and bolt manufacturing",332722,"Bolt, Nut, Screw, Rivet, and Washer Manufacturing",332722,"Bolt, Nut, Screw, Rivet, and Washer Manufacturing"
+332800,"Coating, engraving, heat treating and allied activities",332811,Metal Heat Treating,332811,Metal Heat Treating
+332800,"Coating, engraving, heat treating and allied activities",332812,"Metal Coating, Engraving (except Jewelry and Silverware), and Allied Services to Manufacturers",332812,"Metal Coating, Engraving (except Jewelry and Silverware), and Allied Services to Manufacturers"
+332800,"Coating, engraving, heat treating and allied activities",332813,"Electroplating, Plating, Polishing, Anodizing, and Coloring",332813,"Electroplating, Plating, Polishing, Anodizing, and Coloring"
+332913,Plumbing fixture fitting and trim manufacturing,332913,Plumbing Fixture Fitting and Trim Manufacturing,332913,Plumbing Fixture Fitting and Trim Manufacturing
+33291A,Valve and fittings other than plumbing,332919,Other Metal Valve and Pipe Fitting Manufacturing,332919,Other Metal Valve and Pipe Fitting Manufacturing
+33291A,Valve and fittings other than plumbing,332911,Industrial Valve Manufacturing,332911,Industrial Valve Manufacturing
+33291A,Valve and fittings other than plumbing,332912,Fluid Power Valve and Hose Fitting Manufacturing,332912,Fluid Power Valve and Hose Fitting Manufacturing
+332991,Ball and roller bearing manufacturing,332991,Ball and Roller Bearing Manufacturing,332991,Ball and Roller Bearing Manufacturing
+332996,Fabricated pipe and pipe fitting manufacturing,332996,Fabricated Pipe and Pipe Fitting Manufacturing,332996,Fabricated Pipe and Pipe Fitting Manufacturing
+332999,Other fabricated metal manufacturing,332999,All Other Miscellaneous Fabricated Metal Product Manufacturing,332999,All Other Miscellaneous Fabricated Metal Product Manufacturing
+33299A,"Ammunition, arms, ordnance, and accessories manufacturing",332992,Small Arms Ammunition Manufacturing,332992,Small Arms Ammunition Manufacturing
+33299A,"Ammunition, arms, ordnance, and accessories manufacturing",332993,Ammunition (except Small Arms) Manufacturing,332993,Ammunition (except Small Arms) Manufacturing
+33299A,"Ammunition, arms, ordnance, and accessories manufacturing",332994,"Small Arms, Ordnance, and Ordnance Accessories Manufacturing",332994,"Small Arms, Ordnance, and Ordnance Accessories Manufacturing"
+333111,Farm machinery and equipment manufacturing,333111,Farm Machinery and Equipment Manufacturing,333111,Farm Machinery and Equipment Manufacturing
+333112,Lawn and garden equipment manufacturing,333112,Lawn and Garden Tractor and Home Lawn and Garden Equipment Manufacturing,333112,Lawn and Garden Tractor and Home Lawn and Garden Equipment Manufacturing
+333120,Construction machinery manufacturing,333120,Construction Machinery Manufacturing,333120,Construction Machinery Manufacturing
+333130,Mining and oil and gas field machinery manufacturing,333131,Mining Machinery and Equipment Manufacturing,333131,Mining Machinery and Equipment Manufacturing
+333130,Mining and oil and gas field machinery manufacturing,333132,Oil and Gas Field Machinery and Equipment Manufacturing,333132,Oil and Gas Field Machinery and Equipment Manufacturing
+333242,Semiconductor machinery manufacturing,333242,Semiconductor Machinery Manufacturing,333242,Semiconductor Machinery Manufacturing
+33329A,Other industrial machinery manufacturing,333241,Food Product Machinery Manufacturing,333241,Food Product Machinery Manufacturing
+33329A,Other industrial machinery manufacturing,333243,"Sawmill, Woodworking, and Paper Machinery Manufacturing",333243,"Sawmill, Woodworking, and Paper Machinery Manufacturing"
+33329A,Other industrial machinery manufacturing,333244,Printing Machinery and Equipment Manufacturing,333244,Printing Machinery and Equipment Manufacturing
+33329A,Other industrial machinery manufacturing,333249,Other Industrial Machinery Manufacturing,333249,Other Industrial Machinery Manufacturing
+333314,Optical instrument and lens manufacturing,333314,Optical Instrument and Lens Manufacturing,333314,Optical Instrument and Lens Manufacturing
+333316,Photographic and photocopying equipment manufacturing,333316,Photographic and Photocopying Equipment Manufacturing,333316,Photographic and Photocopying Equipment Manufacturing
+333318,Other commercial and service industry machinery manufacturing,333318,Other Commercial and Service Industry Machinery Manufacturing,333318,Other Commercial and Service Industry Machinery Manufacturing
+333413,Industrial and commercial fan and blower and air purification equipment manufacturing,333413,Industrial and Commercial Fan and Blower and Air Purification Equipment Manufacturing,333413,Industrial and Commercial Fan and Blower and Air Purification Equipment Manufacturing
+333414,Heating equipment (except warm air furnaces) manufacturing,333414,Heating Equipment (except Warm Air Furnaces) Manufacturing,333414,Heating Equipment (except Warm Air Furnaces) Manufacturing
+333415,"Air conditioning, refrigeration, and warm air heating equipment manufacturing",333415,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing,333415,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing
+333511,Industrial mold manufacturing,333511,Industrial Mold Manufacturing,333511,Industrial Mold Manufacturing
+333514,"Special tool, die, jig, and fixture manufacturing",333514,"Special Die and Tool, Die Set, Jig, and Fixture Manufacturing",333514,"Special Die and Tool, Die Set, Jig, and Fixture Manufacturing"
+333517,Machine tool manufacturing,333517,Machine Tool Manufacturing,333517,Machine Tool Manufacturing
+33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",333515,Cutting Tool and Machine Tool Accessory Manufacturing,333515,Cutting Tool and Machine Tool Accessory Manufacturing
+33351B,"Cutting and machine tool accessory, rolling mill, and other metalworking machinery manufacturing",333519,Rolling Mill and Other Metalworking Machinery Manufacturing,333519,Rolling Mill and Other Metalworking Machinery Manufacturing
+333611,Turbine and turbine generator set units manufacturing,333611,Turbine and Turbine Generator Set Units Manufacturing,333611,Turbine and Turbine Generator Set Units Manufacturing
+333612,"Speed changer, industrial high-speed drive, and gear manufacturing",333612,"Speed Changer, Industrial High-Speed Drive, and Gear Manufacturing",333612,"Speed Changer, Industrial High-Speed Drive, and Gear Manufacturing"
+333613,Mechanical power transmission equipment manufacturing,333613,Mechanical Power Transmission Equipment Manufacturing,333613,Mechanical Power Transmission Equipment Manufacturing
+333618,Other engine equipment manufacturing,333618,Other Engine Equipment Manufacturing,333618,Other Engine Equipment Manufacturing
+333912,Air and gas compressor manufacturing,333912,Air and Gas Compressor Manufacturing,333912,Air and Gas Compressor Manufacturing
+33391A,Pump and pumping equipment manufacturing,333911,Pump and Pumping Equipment Manufacturing,333914,"Measuring, Dispensing, and Other Pumping Equipment Manufacturing"
+33391A,Pump and pumping equipment manufacturing,333913,Measuring and Dispensing Pump Manufacturing,333914,"Measuring, Dispensing, and Other Pumping Equipment Manufacturing"
+333920,Material handling equipment manufacturing,333921,Elevator and Moving Stairway Manufacturing,333921,Elevator and Moving Stairway Manufacturing
+333920,Material handling equipment manufacturing,333922,Conveyor and Conveying Equipment Manufacturing,333922,Conveyor and Conveying Equipment Manufacturing
+333920,Material handling equipment manufacturing,333923,"Overhead Traveling Crane, Hoist, and Monorail System Manufacturing",333923,"Overhead Traveling Crane, Hoist, and Monorail System Manufacturing"
+333920,Material handling equipment manufacturing,333924,"Industrial Truck, Tractor, Trailer, and Stacker Machinery Manufacturing",333924,"Industrial Truck, Tractor, Trailer, and Stacker Machinery Manufacturing"
+333991,Power-driven handtool manufacturing,333991,Power-Driven Handtool Manufacturing,333991,Power-Driven Handtool Manufacturing
+333993,Packaging machinery manufacturing,333993,Packaging Machinery Manufacturing,333993,Packaging Machinery Manufacturing
+333994,Industrial process furnace and oven manufacturing,333994,Industrial Process Furnace and Oven Manufacturing,333994,Industrial Process Furnace and Oven Manufacturing
+33399A,Other general purpose machinery manufacturing,333992,Welding and Soldering Equipment Manufacturing,333992,Welding and Soldering Equipment Manufacturing
+33399A,Other general purpose machinery manufacturing,333997,Scale and Balance Manufacturing,333997,Scale and Balance Manufacturing
+33399A,Other general purpose machinery manufacturing,333999,All Other Miscellaneous General Purpose Machinery Manufacturing,333999,All Other Miscellaneous General Purpose Machinery Manufacturing
+33399B,Fluid power process machinery,333995,Fluid Power Cylinder and Actuator Manufacturing,333995,Fluid Power Cylinder and Actuator Manufacturing
+33399B,Fluid power process machinery,333996,Fluid Power Pump and Motor Manufacturing,333996,Fluid Power Pump and Motor Manufacturing
+334111,Electronic computer manufacturing,334111,Electronic Computer Manufacturing,334111,Electronic Computer Manufacturing
+334112,Computer storage device manufacturing,334112,Computer Storage Device Manufacturing,334112,Computer Storage Device Manufacturing
+334118,Computer terminals and other computer peripheral equipment manufacturing,334118,Computer Terminal and Other Computer Peripheral Equipment Manufacturing,334118,Computer Terminal and Other Computer Peripheral Equipment Manufacturing
+334210,Telephone apparatus manufacturing,334210,Telephone Apparatus Manufacturing,334210,Telephone Apparatus Manufacturing
+334220,Broadcast and wireless communications equipment,334220,Radio and Television Broadcasting and Wireless Communications Equipment Manufacturing,334220,Radio and Television Broadcasting and Wireless Communications Equipment Manufacturing
+334290,Other communications equipment manufacturing,334290,Other Communications Equipment Manufacturing,334290,Other Communications Equipment Manufacturing
+334300,Audio and video equipment manufacturing,334310,Audio and Video Equipment Manufacturing,334310,Audio and Video Equipment Manufacturing
+334413,Semiconductor and related device manufacturing,334413,Semiconductor and Related Device Manufacturing,334413,Semiconductor and Related Device Manufacturing
+334418,Printed circuit assembly (electronic assembly) manufacturing,334418,Printed Circuit Assembly (Electronic Assembly) Manufacturing,334418,Printed Circuit Assembly (Electronic Assembly) Manufacturing
+33441A,Other electronic component manufacturing,334412,Bare Printed Circuit Board Manufacturing,334412,Bare Printed Circuit Board Manufacturing
+33441A,Other electronic component manufacturing,334416,"Capacitor, Resistor, Coil, Transformer, and Other Inductor Manufacturing",334416,"Capacitor, Resistor, Coil, Transformer, and Other Inductor Manufacturing"
+33441A,Other electronic component manufacturing,334417,Electronic Connector Manufacturing,334417,Electronic Connector Manufacturing
+33441A,Other electronic component manufacturing,334419,Other Electronic Component Manufacturing,334419,Other Electronic Component Manufacturing
+334510,Electromedical and electrotherapeutic apparatus manufacturing,334510,Electromedical and Electrotherapeutic Apparatus Manufacturing,334510,Electromedical and Electrotherapeutic Apparatus Manufacturing
+334511,"Search, detection, and navigation instruments manufacturing",334511,"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical System and Instrument Manufacturing",334511,"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical System and Instrument Manufacturing"
+334512,Automatic environmental control manufacturing,334512,"Automatic Environmental Control Manufacturing for Residential, Commercial, and Appliance Use",334512,"Automatic Environmental Control Manufacturing for Residential, Commercial, and Appliance Use"
+334513,Industrial process variable instruments manufacturing,334513,"Instruments and Related Products Manufacturing for Measuring, Displaying, and Controlling Industrial Process Variables",334513,"Instruments and Related Products Manufacturing for Measuring, Displaying, and Controlling Industrial Process Variables"
+334514,Totalizing fluid meter and counting device manufacturing,334514,Totalizing Fluid Meter and Counting Device Manufacturing,334514,Totalizing Fluid Meter and Counting Device Manufacturing
+334515,Electricity and signal testing instruments manufacturing,334515,Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals,334515,Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals
+334516,Analytical laboratory instrument manufacturing,334516,Analytical Laboratory Instrument Manufacturing,334516,Analytical Laboratory Instrument Manufacturing
+334517,Irradiation apparatus manufacturing,334517,Irradiation Apparatus Manufacturing,334517,Irradiation Apparatus Manufacturing
+33451A,"Watch, clock, and other measuring and controlling device manufacturing",334519,Other Measuring and Controlling Device Manufacturing,334519,Other Measuring and Controlling Device Manufacturing
+334610,Manufacturing and reproducing magnetic and optical media,334613,Blank Magnetic and Optical Recording Media Manufacturing,334613,Blank Magnetic and Optical Recording Media Manufacturing
+334610,Manufacturing and reproducing magnetic and optical media,334614,"Software and Other Prerecorded Compact Disc, Tape, and Record Reproducing ",334614,"Software and Other Prerecorded Compact Disc, Tape, and Record Reproducing "
+335110,Electric lamp bulb and part manufacturing,335110,Electric Lamp Bulb and Part Manufacturing,335110,Electric Lamp Bulb and Part Manufacturing
+335120,Lighting fixture manufacturing,335121,Residential Electric Lighting Fixture Manufacturing,335121,Residential Electric Lighting Fixture Manufacturing
+335120,Lighting fixture manufacturing,335122,"Commercial, Industrial, and Institutional Electric Lighting Fixture Manufacturing",335122,"Commercial, Industrial, and Institutional Electric Lighting Fixture Manufacturing"
+335120,Lighting fixture manufacturing,335129,Other Lighting Equipment Manufacturing,335129,Other Lighting Equipment Manufacturing
+335210,Small electrical appliance manufacturing,335210,Small Electrical Appliance Manufacturing,335210,Small Electrical Appliance Manufacturing
+335221,Household cooking appliance manufacturing,335221,Household Cooking Appliance Manufacturing,335220,Major Household Appliance Manufacturing
+335222,Household refrigerator and home freezer manufacturing,335222,Household Refrigerator and Home Freezer Manufacturing,335220,Major Household Appliance Manufacturing
+335224,Household laundry equipment manufacturing,335224,Household Laundry Equipment Manufacturing,335220,Major Household Appliance Manufacturing
+335228,Other major household appliance manufacturing,335228,Other Major Household Appliance Manufacturing,335220,Major Household Appliance Manufacturing
+335311,"Power, distribution, and specialty transformer manufacturing",335311,"Power, Distribution, and Specialty Transformer Manufacturing",335311,"Power, Distribution, and Specialty Transformer Manufacturing"
+335312,Motor and generator manufacturing,335312,Motor and Generator Manufacturing,335312,Motor and Generator Manufacturing
+335313,Switchgear and switchboard apparatus manufacturing,335313,Switchgear and Switchboard Apparatus Manufacturing,335313,Switchgear and Switchboard Apparatus Manufacturing
+335314,Relay and industrial control manufacturing,335314,Relay and Industrial Control Manufacturing,335314,Relay and Industrial Control Manufacturing
+335911,Storage battery manufacturing,335911,Storage Battery Manufacturing,335911,Storage Battery Manufacturing
+335912,Primary battery manufacturing,335912,Primary Battery Manufacturing,335912,Primary Battery Manufacturing
+335920,Communication and energy wire and cable manufacturing,335921,Fiber Optic Cable Manufacturing,335921,Fiber Optic Cable Manufacturing
+335920,Communication and energy wire and cable manufacturing,335929,Other Communication and Energy Wire Manufacturing,335929,Other Communication and Energy Wire Manufacturing
+335930,Wiring device manufacturing,335931,Current-Carrying Wiring Device Manufacturing,335931,Current-Carrying Wiring Device Manufacturing
+335930,Wiring device manufacturing,335932,Noncurrent-Carrying Wiring Device Manufacturing,335932,Noncurrent-Carrying Wiring Device Manufacturing
+335991,Carbon and graphite product manufacturing,335991,Carbon and Graphite Product Manufacturing,335991,Carbon and Graphite Product Manufacturing
+335999,All other miscellaneous electrical equipment and component manufacturing,335999,All Other Miscellaneous Electrical Equipment and Component Manufacturing,335999,All Other Miscellaneous Electrical Equipment and Component Manufacturing
+336111,Automobile manufacturing,336111,Automobile Manufacturing,336111,Automobile Manufacturing
+336112,Light truck and utility vehicle manufacturing,336112,Light Truck and Utility Vehicle Manufacturing,336112,Light Truck and Utility Vehicle Manufacturing
+336120,Heavy duty truck manufacturing,336120,Heavy Duty Truck Manufacturing,336120,Heavy Duty Truck Manufacturing
+336211,Motor vehicle body manufacturing,336211,Motor Vehicle Body Manufacturing,336211,Motor Vehicle Body Manufacturing
+336212,Truck trailer manufacturing,336212,Truck Trailer Manufacturing,336212,Truck Trailer Manufacturing
+336213,Motor home manufacturing,336213,Motor Home Manufacturing,336213,Motor Home Manufacturing
+336214,Travel trailer and camper manufacturing,336214,Travel Trailer and Camper Manufacturing,336214,Travel Trailer and Camper Manufacturing
+336310,Motor vehicle gasoline engine and engine parts manufacturing,336310,Motor Vehicle Gasoline Engine and Engine Parts Manufacturing,336310,Motor Vehicle Gasoline Engine and Engine Parts Manufacturing
+336320,Motor vehicle electrical and electronic equipment manufacturing,336320,Motor Vehicle Electrical and Electronic Equipment Manufacturing,336320,Motor Vehicle Electrical and Electronic Equipment Manufacturing
+336350,Motor vehicle transmission and power train parts manufacturing,336350,Motor Vehicle Transmission and Power Train Parts Manufacturing,336350,Motor Vehicle Transmission and Power Train Parts Manufacturing
+336360,Motor vehicle seating and interior trim manufacturing,336360,Motor Vehicle Seating and Interior Trim Manufacturing,336360,Motor Vehicle Seating and Interior Trim Manufacturing
+336370,Motor vehicle metal stamping,336370,Motor Vehicle Metal Stamping,336370,Motor Vehicle Metal Stamping
+336390,Other motor vehicle parts manufacturing,336390,Other Motor Vehicle Parts Manufacturing,336390,Other Motor Vehicle Parts Manufacturing
+3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",336330,Motor Vehicle Steering and Suspension Components (except Spring) Manufacturing,336330,Motor Vehicle Steering and Suspension Components (except Spring) Manufacturing
+3363A0,"Motor vehicle steering, suspension component (except spring), and brake systems manufacturing",336340,Motor Vehicle Brake System Manufacturing,336340,Motor Vehicle Brake System Manufacturing
+336411,Aircraft manufacturing,336411,Aircraft Manufacturing,336411,Aircraft Manufacturing
+336412,Aircraft engine and engine parts manufacturing,336412,Aircraft Engine and Engine Parts Manufacturing,336412,Aircraft Engine and Engine Parts Manufacturing
+336413,Other aircraft parts and auxiliary equipment manufacturing,336413,Other Aircraft Parts and Auxiliary Equipment Manufacturing,336413,Other Aircraft Parts and Auxiliary Equipment Manufacturing
+336414,Guided missile and space vehicle manufacturing,336414,Guided Missile and Space Vehicle Manufacturing,336414,Guided Missile and Space Vehicle Manufacturing
+33641A,Propulsion units and parts for space vehicles and guided missiles,336415,Guided Missile and Space Vehicle Propulsion Unit and Propulsion Unit Parts Manufacturing,336415,Guided Missile and Space Vehicle Propulsion Unit and Propulsion Unit Parts Manufacturing
+33641A,Propulsion units and parts for space vehicles and guided missiles,336419,Other Guided Missile and Space Vehicle Parts and Auxiliary Equipment Manufacturing,336419,Other Guided Missile and Space Vehicle Parts and Auxiliary Equipment Manufacturing
+336500,Railroad rolling stock manufacturing,336510,Railroad Rolling Stock Manufacturing,336510,Railroad Rolling Stock Manufacturing
+336611,Ship building and repairing,336611,Ship Building and Repairing,336611,Ship Building and Repairing
+336612,Boat building,336612,Boat Building,336612,Boat Building
+336991,"Motorcycle, bicycle, and parts manufacturing",336991,"Motorcycle, Bicycle, and Parts Manufacturing",336991,"Motorcycle, Bicycle, and Parts Manufacturing"
+336992,"Military armored vehicle, tank, and tank component manufacturing",336992,"Military Armored Vehicle, Tank, and Tank Component Manufacturing",336992,"Military Armored Vehicle, Tank, and Tank Component Manufacturing"
+336999,All other transportation equipment manufacturing,336999,All Other Transportation Equipment Manufacturing,336999,All Other Transportation Equipment Manufacturing
+337110,Wood kitchen cabinet and countertop manufacturing,337110,Wood Kitchen Cabinet and Countertop Manufacturing,337110,Wood Kitchen Cabinet and Countertop Manufacturing
+337121,Upholstered household furniture manufacturing,337121,Upholstered Household Furniture Manufacturing,337121,Upholstered Household Furniture Manufacturing
+337122,Nonupholstered wood household furniture manufacturing,337122,Nonupholstered Wood Household Furniture Manufacturing,337122,Nonupholstered Wood Household Furniture Manufacturing
+337127,Institutional furniture manufacturing,337127,Institutional Furniture Manufacturing,337127,Institutional Furniture Manufacturing
+33712N,Other household nonupholstered furniture,337124,Metal Household Furniture Manufacturing,337124,Metal Household Furniture Manufacturing
+33712N,Other household nonupholstered furniture,337125,Household Furniture (except Wood and Metal) Manufacturing,337125,Household Furniture (except Wood and Metal) Manufacturing
+337215,"Showcase, partition, shelving, and locker manufacturing",337215,"Showcase, Partition, Shelving, and Locker Manufacturing",337215,"Showcase, Partition, Shelving, and Locker Manufacturing"
+33721A,Office furniture and custom architectural woodwork and millwork manufacturing,337214,Office Furniture (except Wood) Manufacturing,337214,Office Furniture (except Wood) Manufacturing
+33721A,Office furniture and custom architectural woodwork and millwork manufacturing,337211,Wood Office Furniture Manufacturing,337211,Wood Office Furniture Manufacturing
+33721A,Office furniture and custom architectural woodwork and millwork manufacturing,337212,Custom Architectural Woodwork and Millwork Manufacturing,337212,Custom Architectural Woodwork and Millwork Manufacturing
+337900,Other furniture related product manufacturing,337910,Mattress Manufacturing,337910,Mattress Manufacturing
+337900,Other furniture related product manufacturing,337920,Blind and Shade Manufacturing,337920,Blind and Shade Manufacturing
+339112,Surgical and medical instrument manufacturing,339112,Surgical and Medical Instrument Manufacturing,339112,Surgical and Medical Instrument Manufacturing
+339113,Surgical appliance and supplies manufacturing,339113,Surgical Appliance and Supplies Manufacturing,339113,Surgical Appliance and Supplies Manufacturing
+339114,Dental equipment and supplies manufacturing,339114,Dental Equipment and Supplies Manufacturing,339114,Dental Equipment and Supplies Manufacturing
+339115,Ophthalmic goods manufacturing,339115,Ophthalmic Goods Manufacturing,339115,Ophthalmic Goods Manufacturing
+339116,Dental laboratories,339116,Dental Laboratories,339116,Dental Laboratories
+339910,Jewelry and silverware manufacturing,339910,Jewelry and Silverware Manufacturing,339910,Jewelry and Silverware Manufacturing
+339920,Sporting and athletic goods manufacturing,339920,Sporting and Athletic Goods Manufacturing,339920,Sporting and Athletic Goods Manufacturing
+339930,"Doll, toy, and game manufacturing",339930,"Doll, Toy, and Game Manufacturing",339930,"Doll, Toy, and Game Manufacturing"
+339940,Office supplies (except paper) manufacturing,339940,Office Supplies (except Paper) Manufacturing,339940,Office Supplies (except Paper) Manufacturing
+339950,Sign manufacturing,339950,Sign Manufacturing,339950,Sign Manufacturing
+339990,All other miscellaneous manufacturing,339991,"Gasket, Packing, and Sealing Device Manufacturing",339991,"Gasket, Packing, and Sealing Device Manufacturing"
+339990,All other miscellaneous manufacturing,339992,Musical Instrument Manufacturing,339992,Musical Instrument Manufacturing
+339990,All other miscellaneous manufacturing,339993,"Fastener, Button, Needle, and Pin Manufacturing",339993,"Fastener, Button, Needle, and Pin Manufacturing"
+339990,All other miscellaneous manufacturing,339994,"Broom, Brush, and Mop Manufacturing",339994,"Broom, Brush, and Mop Manufacturing"
+339990,All other miscellaneous manufacturing,339995,Burial Casket Manufacturing,339995,Burial Casket Manufacturing
+339990,All other miscellaneous manufacturing,339999,All Other Miscellaneous Manufacturing,339999,All Other Miscellaneous Manufacturing
+423100,Motor vehicle and motor vehicle parts and supplies,423110,Automobile and Other Motor Vehicle Merchant Wholesalers,423110,Automobile and Other Motor Vehicle Merchant Wholesalers
+423100,Motor vehicle and motor vehicle parts and supplies,423120,Motor Vehicle Supplies and New Parts Merchant Wholesalers,423120,Motor Vehicle Supplies and New Parts Merchant Wholesalers
+423100,Motor vehicle and motor vehicle parts and supplies,423130,Tire and Tube Merchant Wholesalers,423130,Tire and Tube Merchant Wholesalers
+423100,Motor vehicle and motor vehicle parts and supplies,423140,Motor Vehicle Parts (Used) Merchant Wholesalers,423140,Motor Vehicle Parts (Used) Merchant Wholesalers
+423400,Professional and commercial equipment and supplies,423410,Photographic Equipment and Supplies Merchant Wholesalers,423410,Photographic Equipment and Supplies Merchant Wholesalers
+423400,Professional and commercial equipment and supplies,423420,Office Equipment Merchant Wholesalers,423420,Office Equipment Merchant Wholesalers
+423400,Professional and commercial equipment and supplies,423430,Computer and Computer Peripheral Equipment and Software Merchant Wholesalers,423430,Computer and Computer Peripheral Equipment and Software Merchant Wholesalers
+423400,Professional and commercial equipment and supplies,423440,Other Commercial Equipment Merchant Wholesalers,423440,Other Commercial Equipment Merchant Wholesalers
+423400,Professional and commercial equipment and supplies,423450,"Medical, Dental, and Hospital Equipment and Supplies Merchant Wholesalers",423450,"Medical, Dental, and Hospital Equipment and Supplies Merchant Wholesalers"
+423400,Professional and commercial equipment and supplies,423460,Ophthalmic Goods Merchant Wholesalers,423460,Ophthalmic Goods Merchant Wholesalers
+423400,Professional and commercial equipment and supplies,423490,Other Professional Equipment and Supplies Merchant Wholesalers,423490,Other Professional Equipment and Supplies Merchant Wholesalers
+423600,Household appliances and electrical and electronic goods,423610,"Electrical Apparatus and Equipment, Wiring Supplies, and Related Equipment Merchant Wholesalers",423610,"Electrical Apparatus and Equipment, Wiring Supplies, and Related Equipment Merchant Wholesalers"
+423600,Household appliances and electrical and electronic goods,423620,"Household Appliances, Electric Housewares, and Consumer Electronics Merchant Wholesalers",423620,"Household Appliances, Electric Housewares, and Consumer Electronics Merchant Wholesalers"
+423600,Household appliances and electrical and electronic goods,423690,Other Electronic Parts and Equipment Merchant Wholesalers,423690,Other Electronic Parts and Equipment Merchant Wholesalers
+423800,"Machinery, equipment, and supplies",423810,Construction and Mining (except Oil Well) Machinery and Equipment Merchant Wholesalers,423810,Construction and Mining (except Oil Well) Machinery and Equipment Merchant Wholesalers
+423800,"Machinery, equipment, and supplies",423820,Farm and Garden Machinery and Equipment Merchant Wholesalers,423820,Farm and Garden Machinery and Equipment Merchant Wholesalers
+423800,"Machinery, equipment, and supplies",423830,Industrial Machinery and Equipment Merchant Wholesalers,423830,Industrial Machinery and Equipment Merchant Wholesalers
+423800,"Machinery, equipment, and supplies",423840,Industrial Supplies Merchant Wholesalers,423840,Industrial Supplies Merchant Wholesalers
+423800,"Machinery, equipment, and supplies",423850,Service Establishment Equipment and Supplies Merchant Wholesalers,423850,Service Establishment Equipment and Supplies Merchant Wholesalers
+423800,"Machinery, equipment, and supplies",423860,Transportation Equipment and Supplies (except Motor Vehicle) Merchant Wholesalers,423860,Transportation Equipment and Supplies (except Motor Vehicle) Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423210,Furniture Merchant Wholesalers,423210,Furniture Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423220,Home Furnishing Merchant Wholesalers,423220,Home Furnishing Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423310,"Lumber, Plywood, Millwork, and Wood Panel Merchant Wholesalers",423310,"Lumber, Plywood, Millwork, and Wood Panel Merchant Wholesalers"
+423A00,Other durable goods merchant wholesalers,423320,"Brick, Stone, and Related Construction Material Merchant Wholesalers",423320,"Brick, Stone, and Related Construction Material Merchant Wholesalers"
+423A00,Other durable goods merchant wholesalers,423330,"Roofing, Siding, and Insulation Material Merchant Wholesalers",423330,"Roofing, Siding, and Insulation Material Merchant Wholesalers"
+423A00,Other durable goods merchant wholesalers,423390,Other Construction Material Merchant Wholesalers,423390,Other Construction Material Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423510,Metal Service Centers and Other Metal Merchant Wholesalers,423510,Metal Service Centers and Other Metal Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423520,Coal and Other Mineral and Ore Merchant Wholesalers,423520,Coal and Other Mineral and Ore Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423710,Hardware Merchant Wholesalers,423710,Hardware Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423720,Plumbing and Heating Equipment and Supplies (Hydronics) Merchant Wholesalers,423720,Plumbing and Heating Equipment and Supplies (Hydronics) Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423730,Warm Air Heating and Air-Conditioning Equipment and Supplies Merchant Wholesalers,423730,Warm Air Heating and Air-Conditioning Equipment and Supplies Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423740,Refrigeration Equipment and Supplies Merchant Wholesalers,423740,Refrigeration Equipment and Supplies Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423910,Sporting and Recreational Goods and Supplies Merchant Wholesalers,423910,Sporting and Recreational Goods and Supplies Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423920,Toy and Hobby Goods and Supplies Merchant Wholesalers,423920,Toy and Hobby Goods and Supplies Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423930,Recyclable Material Merchant Wholesalers,423930,Recyclable Material Merchant Wholesalers
+423A00,Other durable goods merchant wholesalers,423940,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",423940,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers"
+423A00,Other durable goods merchant wholesalers,423990,Other Miscellaneous Durable Goods Merchant Wholesalers,423990,Other Miscellaneous Durable Goods Merchant Wholesalers
+424200,Drugs and druggists' sundries,424210,Drugs and Druggists' Sundries Merchant Wholesalers,424210,Drugs and Druggists' Sundries Merchant Wholesalers
+424400,Grocery and related product wholesalers,424410,General Line Grocery Merchant Wholesalers,424410,General Line Grocery Merchant Wholesalers
+424400,Grocery and related product wholesalers,424420,Packaged Frozen Food Merchant Wholesalers,424420,Packaged Frozen Food Merchant Wholesalers
+424400,Grocery and related product wholesalers,424430,Dairy Product (except Dried or Canned) Merchant Wholesalers,424430,Dairy Product (except Dried or Canned) Merchant Wholesalers
+424400,Grocery and related product wholesalers,424440,Poultry and Poultry Product Merchant Wholesalers,424440,Poultry and Poultry Product Merchant Wholesalers
+424400,Grocery and related product wholesalers,424450,Confectionery Merchant Wholesalers,424450,Confectionery Merchant Wholesalers
+424400,Grocery and related product wholesalers,424460,Fish and Seafood Merchant Wholesalers,424460,Fish and Seafood Merchant Wholesalers
+424400,Grocery and related product wholesalers,424470,Meat and Meat Product Merchant Wholesalers,424470,Meat and Meat Product Merchant Wholesalers
+424400,Grocery and related product wholesalers,424480,Fresh Fruit and Vegetable Merchant Wholesalers,424480,Fresh Fruit and Vegetable Merchant Wholesalers
+424400,Grocery and related product wholesalers,424490,Other Grocery and Related Products Merchant Wholesalers,424490,Other Grocery and Related Products Merchant Wholesalers
+424700,Petroleum and petroleum products,424710,Petroleum Bulk Stations and Terminals,424710,Petroleum Bulk Stations and Terminals
+424700,Petroleum and petroleum products,424720,Petroleum and Petroleum Products Merchant Wholesalers (except Bulk Stations and Terminals),424720,Petroleum and Petroleum Products Merchant Wholesalers (except Bulk Stations and Terminals)
+424A00,Other nondurable goods merchant wholesalers,424110,Printing and Writing Paper Merchant Wholesalers,424110,Printing and Writing Paper Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424120,Stationery and Office Supplies Merchant Wholesalers,424120,Stationery and Office Supplies Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424130,Industrial and Personal Service Paper Merchant Wholesalers,424130,Industrial and Personal Service Paper Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424310,"Piece Goods, Notions, and Other Dry Goods Merchant Wholesalers",424310,"Piece Goods, Notions, and Other Dry Goods Merchant Wholesalers"
+424A00,Other nondurable goods merchant wholesalers,424320,Men's and Boys' Clothing and Furnishings Merchant Wholesalers,424320,Men's and Boys' Clothing and Furnishings Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424330,"Women's, Children's, and Infants' Clothing and Accessories Merchant Wholesalers",424330,"Women's, Children's, and Infants' Clothing and Accessories Merchant Wholesalers"
+424A00,Other nondurable goods merchant wholesalers,424340,Footwear Merchant Wholesalers,424340,Footwear Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424510,Grain and Field Bean Merchant Wholesalers,424510,Grain and Field Bean Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424520,Livestock Merchant Wholesalers,424520,Livestock Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424590,Other Farm Product Raw Material Merchant Wholesalers,424590,Other Farm Product Raw Material Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424610,Plastics Materials and Basic Forms and Shapes Merchant Wholesalers,424610,Plastics Materials and Basic Forms and Shapes Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424690,Other Chemical and Allied Products Merchant Wholesalers,424690,Other Chemical and Allied Products Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424810,Beer and Ale Merchant Wholesalers,424810,Beer and Ale Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424820,Wine and Distilled Alcoholic Beverage Merchant Wholesalers,424820,Wine and Distilled Alcoholic Beverage Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424910,Farm Supplies Merchant Wholesalers,424910,Farm Supplies Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424920,"Book, Periodical, and Newspaper Merchant Wholesalers",424920,"Book, Periodical, and Newspaper Merchant Wholesalers"
+424A00,Other nondurable goods merchant wholesalers,424930,"Flower, Nursery Stock, and Florists' Supplies Merchant Wholesalers",424930,"Flower, Nursery Stock, and Florists' Supplies Merchant Wholesalers"
+424A00,Other nondurable goods merchant wholesalers,424940,Tobacco and Tobacco Product Merchant Wholesalers,424940,Tobacco and Tobacco Product Merchant Wholesalers
+424A00,Other nondurable goods merchant wholesalers,424950,"Paint, Varnish, and Supplies Merchant Wholesalers",424950,"Paint, Varnish, and Supplies Merchant Wholesalers"
+424A00,Other nondurable goods merchant wholesalers,424990,Other Miscellaneous Nondurable Goods Merchant Wholesalers,424990,Other Miscellaneous Nondurable Goods Merchant Wholesalers
+425000,Wholesale electronic markets and agents and brokers,425110,Business to Business Electronic Markets,425110,Business to Business Electronic Markets
+425000,Wholesale electronic markets and agents and brokers,425120,Wholesale Trade Agents and Brokers,425120,Wholesale Trade Agents and Brokers
+441000,Motor vehicle and parts dealers,441110,New Car Dealers,441110,New Car Dealers
+441000,Motor vehicle and parts dealers,441120,Used Car Dealers,441120,Used Car Dealers
+441000,Motor vehicle and parts dealers,441210,Recreational Vehicle Dealers,441210,Recreational Vehicle Dealers
+441000,Motor vehicle and parts dealers,441222,Boat Dealers,441222,Boat Dealers
+441000,Motor vehicle and parts dealers,441228,"Motorcycle, ATV, and All Other Motor Vehicle Dealers",441228,"Motorcycle, ATV, and All Other Motor Vehicle Dealers"
+441000,Motor vehicle and parts dealers,441310,Automotive Parts and Accessories Stores,441310,Automotive Parts and Accessories Stores
+441000,Motor vehicle and parts dealers,441320,Tire Dealers,441320,Tire Dealers
+444000,Building material and garden equipment and supplies dealers,444110,Home Centers,444110,Home Centers
+444000,Building material and garden equipment and supplies dealers,444120,Paint and Wallpaper Stores,444120,Paint and Wallpaper Stores
+444000,Building material and garden equipment and supplies dealers,444130,Hardware Stores,444130,Hardware Stores
+444000,Building material and garden equipment and supplies dealers,444190,Other Building Material Dealers,444190,Other Building Material Dealers
+444000,Building material and garden equipment and supplies dealers,444210,Outdoor Power Equipment Stores,444210,Outdoor Power Equipment Stores
+444000,Building material and garden equipment and supplies dealers,444220,"Nursery, Garden Center, and Farm Supply Stores",444220,"Nursery, Garden Center, and Farm Supply Stores"
+445000,Food and beverage stores,445110,Supermarkets and Other Grocery (except Convenience) Stores,445110,Supermarkets and Other Grocery (except Convenience) Stores
+445000,Food and beverage stores,445120,Convenience Stores,445120,Convenience Stores
+445000,Food and beverage stores,445210,Meat Markets,445210,Meat Markets
+445000,Food and beverage stores,445220,Fish and Seafood Markets,445220,Fish and Seafood Markets
+445000,Food and beverage stores,445230,Fruit and Vegetable Markets,445230,Fruit and Vegetable Markets
+445000,Food and beverage stores,445291,Baked Goods Stores,445291,Baked Goods Stores
+445000,Food and beverage stores,445292,Confectionery and Nut Stores,445292,Confectionery and Nut Stores
+445000,Food and beverage stores,445299,All Other Specialty Food Stores,445299,All Other Specialty Food Stores
+445000,Food and beverage stores,445310,"Beer, Wine, and Liquor Stores",445310,"Beer, Wine, and Liquor Stores"
+446000,Health and personal care stores,446110,Pharmacies and Drug Stores,446110,Pharmacies and Drug Stores
+446000,Health and personal care stores,446120,"Cosmetics, Beauty Supplies, and Perfume Stores",446120,"Cosmetics, Beauty Supplies, and Perfume Stores"
+446000,Health and personal care stores,446130,Optical Goods Stores,446130,Optical Goods Stores
+446000,Health and personal care stores,446191,Food (Health) Supplement Stores,446191,Food (Health) Supplement Stores
+446000,Health and personal care stores,446199,All Other Health and Personal Care Stores,446199,All Other Health and Personal Care Stores
+447000,Gasoline stations,447110,Gasoline Stations with Convenience Stores,447110,Gasoline Stations with Convenience Stores
+447000,Gasoline stations,447190,Other Gasoline Stations,447190,Other Gasoline Stations
+448000,Clothing and clothing accessories stores,448110,Men's Clothing Stores,448110,Men's Clothing Stores
+448000,Clothing and clothing accessories stores,448120,Women's Clothing Stores,448120,Women's Clothing Stores
+448000,Clothing and clothing accessories stores,448130,Children's and Infants' Clothing Stores,448130,Children's and Infants' Clothing Stores
+448000,Clothing and clothing accessories stores,448140,Family Clothing Stores,448140,Family Clothing Stores
+448000,Clothing and clothing accessories stores,448150,Clothing Accessories Stores,448150,Clothing Accessories Stores
+448000,Clothing and clothing accessories stores,448190,Other Clothing Stores,448190,Other Clothing Stores
+448000,Clothing and clothing accessories stores,448210,Shoe Stores,448210,Shoe Stores
+448000,Clothing and clothing accessories stores,448310,Jewelry Stores,448310,Jewelry Stores
+448000,Clothing and clothing accessories stores,448320,Luggage and Leather Goods Stores,448320,Luggage and Leather Goods Stores
+452000,General merchandise stores,452111,Department Stores (except Discount Department Stores),452210,Department Stores
+452000,General merchandise stores,452112,Discount Department Stores - insignificant perishable grocery sales,452210,Department Stores
+452000,General merchandise stores,452112,Discount Department Stores - significant perishable grocery sales,452311,Warehouse Clubs and Supercenters
+452000,General merchandise stores,452910,Warehouse Clubs and Supercenters,452311,Warehouse Clubs and Supercenters
+452000,General merchandise stores,452990,All Other General Merchandise Stores,452319,All Other General Merchandise Stores
+454000,Nonstore retailers,454111,Electronic Shopping,454110,Electronic Shopping and Mail-Order Houses
+454000,Nonstore retailers,454112,Electronic Auctions,454110,Electronic Shopping and Mail-Order Houses
+454000,Nonstore retailers,454113,Mail-Order Houses,454110,Electronic Shopping and Mail-Order Houses
+454000,Nonstore retailers,454210,Vending Machine Operators,454210,Vending Machine Operators
+454000,Nonstore retailers,454310,Fuel Dealers,454310,Fuel Dealers
+454000,Nonstore retailers,454390,Other Direct Selling Establishments,454390,Other Direct Selling Establishments
+481000,Air transportation,481111,Scheduled Passenger Air Transportation,481111,Scheduled Passenger Air Transportation
+481000,Air transportation,481112,Scheduled Freight Air Transportation,481112,Scheduled Freight Air Transportation
+481000,Air transportation,481211,Nonscheduled Chartered Passenger Air Transportation,481211,Nonscheduled Chartered Passenger Air Transportation
+481000,Air transportation,481212,Nonscheduled Chartered Freight Air Transportation,481212,Nonscheduled Chartered Freight Air Transportation
+481000,Air transportation,481219,Other Nonscheduled Air Transportation,481219,Other Nonscheduled Air Transportation
+482000,Rail transportation,482111,Line-Haul Railroads,482111,Line-Haul Railroads
+482000,Rail transportation,482112,Short Line Railroads,482112,Short Line Railroads
+483000,Water transportation,483111,Deep Sea Freight Transportation,483111,Deep Sea Freight Transportation
+483000,Water transportation,483112,Deep Sea Passenger Transportation,483112,Deep Sea Passenger Transportation
+483000,Water transportation,483113,Coastal and Great Lakes Freight Transportation,483113,Coastal and Great Lakes Freight Transportation
+483000,Water transportation,483114,Coastal and Great Lakes Passenger Transportation,483114,Coastal and Great Lakes Passenger Transportation
+483000,Water transportation,483211,Inland Water Freight Transportation,483211,Inland Water Freight Transportation
+483000,Water transportation,483212,Inland Water Passenger Transportation,483212,Inland Water Passenger Transportation
+484000,Truck transportation,484110,"General Freight Trucking, Local",484110,"General Freight Trucking, Local"
+484000,Truck transportation,484121,"General Freight Trucking, Long-Distance, Truckload",484121,"General Freight Trucking, Long-Distance, Truckload"
+484000,Truck transportation,484122,"General Freight Trucking, Long-Distance, Less Than Truckload",484122,"General Freight Trucking, Long-Distance, Less Than Truckload"
+484000,Truck transportation,484210,Used Household and Office Goods Moving,484210,Used Household and Office Goods Moving
+484000,Truck transportation,484220,"Specialized Freight (except Used Goods) Trucking, Local",484220,"Specialized Freight (except Used Goods) Trucking, Local"
+484000,Truck transportation,484230,"Specialized Freight (except Used Goods) Trucking, Long-Distance",484230,"Specialized Freight (except Used Goods) Trucking, Long-Distance"
+485000,Transit and ground passenger transportation,485111,Mixed Mode Transit Systems,485111,Mixed Mode Transit Systems
+485000,Transit and ground passenger transportation,485112,Commuter Rail Systems,485112,Commuter Rail Systems
+485000,Transit and ground passenger transportation,485113,Bus and Other Motor Vehicle Transit Systems,485113,Bus and Other Motor Vehicle Transit Systems
+485000,Transit and ground passenger transportation,485119,Other Urban Transit Systems,485119,Other Urban Transit Systems
+485000,Transit and ground passenger transportation,485210,Interurban and Rural Bus Transportation,485210,Interurban and Rural Bus Transportation
+485000,Transit and ground passenger transportation,485310,Taxi Service,485310,Taxi Service
+485000,Transit and ground passenger transportation,485320,Limousine Service,485320,Limousine Service
+485000,Transit and ground passenger transportation,485410,School and Employee Bus Transportation,485410,School and Employee Bus Transportation
+485000,Transit and ground passenger transportation,485510,Charter Bus Industry,485510,Charter Bus Industry
+485000,Transit and ground passenger transportation,485991,Special Needs Transportation,485991,Special Needs Transportation
+485000,Transit and ground passenger transportation,485999,All Other Transit and Ground Passenger Transportation,485999,All Other Transit and Ground Passenger Transportation
+486000,Pipeline transportation,486110,Pipeline Transportation of Crude Oil,486110,Pipeline Transportation of Crude Oil
+486000,Pipeline transportation,486210,Pipeline Transportation of Natural Gas,486210,Pipeline Transportation of Natural Gas
+486000,Pipeline transportation,486910,Pipeline Transportation of Refined Petroleum Products,486910,Pipeline Transportation of Refined Petroleum Products
+486000,Pipeline transportation,486990,All Other Pipeline Transportation,486990,All Other Pipeline Transportation
+48A000,Scenic and sightseeing transportation and support activities,487110,"Scenic and Sightseeing Transportation, Land",487110,"Scenic and Sightseeing Transportation, Land"
+48A000,Scenic and sightseeing transportation and support activities,487210,"Scenic and Sightseeing Transportation, Water",487210,"Scenic and Sightseeing Transportation, Water"
+48A000,Scenic and sightseeing transportation and support activities,487990,"Scenic and Sightseeing Transportation, Other",487990,"Scenic and Sightseeing Transportation, Other"
+48A000,Scenic and sightseeing transportation and support activities,488111,Air Traffic Control,488111,Air Traffic Control
+48A000,Scenic and sightseeing transportation and support activities,488119,Other Airport Operations,488119,Other Airport Operations
+48A000,Scenic and sightseeing transportation and support activities,488190,Other Support Activities for Air Transportation,488190,Other Support Activities for Air Transportation
+48A000,Scenic and sightseeing transportation and support activities,488210,Support Activities for Rail Transportation,488210,Support Activities for Rail Transportation
+48A000,Scenic and sightseeing transportation and support activities,488310,Port and Harbor Operations,488310,Port and Harbor Operations
+48A000,Scenic and sightseeing transportation and support activities,488320,Marine Cargo Handling,488320,Marine Cargo Handling
+48A000,Scenic and sightseeing transportation and support activities,488330,Navigational Services to Shipping,488330,Navigational Services to Shipping
+48A000,Scenic and sightseeing transportation and support activities,488390,Other Support Activities for Water Transportation,488390,Other Support Activities for Water Transportation
+48A000,Scenic and sightseeing transportation and support activities,488410,Motor Vehicle Towing,488410,Motor Vehicle Towing
+48A000,Scenic and sightseeing transportation and support activities,488490,Other Support Activities for Road Transportation,488490,Other Support Activities for Road Transportation
+48A000,Scenic and sightseeing transportation and support activities,488510,Freight Transportation Arrangement,488510,Freight Transportation Arrangement
+48A000,Scenic and sightseeing transportation and support activities,488991,Packing and Crating,488991,Packing and Crating
+48A000,Scenic and sightseeing transportation and support activities,488999,All Other Support Activities for Transportation,488999,All Other Support Activities for Transportation
+491000,Postal service,491110,Postal Service,491110,Postal Service
+492000,Couriers and messengers,492110,Couriers and Express Delivery Services,492110,Couriers and Express Delivery Services
+492000,Couriers and messengers,492210,Local Messengers and Local Delivery,492210,Local Messengers and Local Delivery
+493000,Warehousing and storage,493110,General Warehousing and Storage,493110,General Warehousing and Storage
+493000,Warehousing and storage,493120,Refrigerated Warehousing and Storage,493120,Refrigerated Warehousing and Storage
+493000,Warehousing and storage,493130,Farm Product Warehousing and Storage,493130,Farm Product Warehousing and Storage
+493000,Warehousing and storage,493190,Other Warehousing and Storage,493190,Other Warehousing and Storage
+4B0000,All other retail,442110,Furniture Stores,442110,Furniture Stores
+4B0000,All other retail,442210,Floor Covering Stores,442210,Floor Covering Stores
+4B0000,All other retail,442291,Window Treatment Stores,442291,Window Treatment Stores
+4B0000,All other retail,442299,All Other Home Furnishings Stores,442299,All Other Home Furnishings Stores
+4B0000,All other retail,443141,Household Appliance Stores,443141,Household Appliance Stores
+4B0000,All other retail,443142,Electronics Stores,443142,Electronics Stores
+4B0000,All other retail,451110,Sporting Goods Stores,451110,Sporting Goods Stores
+4B0000,All other retail,451120,"Hobby, Toy, and Game Stores",451120,"Hobby, Toy, and Game Stores"
+4B0000,All other retail,451130,"Sewing, Needlework, and Piece Goods Stores",451130,"Sewing, Needlework, and Piece Goods Stores"
+4B0000,All other retail,451140,Musical Instrument and Supplies Stores,451140,Musical Instrument and Supplies Stores
+4B0000,All other retail,451211,Book Stores,451211,Book Stores
+4B0000,All other retail,451212,News Dealers and Newsstands,451212,News Dealers and Newsstands
+4B0000,All other retail,453110,Florists,453110,Florists
+4B0000,All other retail,453210,Office Supplies and Stationery Stores,453210,Office Supplies and Stationery Stores
+4B0000,All other retail,453220,"Gift, Novelty, and Souvenir Stores",453220,"Gift, Novelty, and Souvenir Stores"
+4B0000,All other retail,453310,Used Merchandise Stores,453310,Used Merchandise Stores
+4B0000,All other retail,453910,Pet and Pet Supplies Stores,453910,Pet and Pet Supplies Stores
+4B0000,All other retail,453920,Art Dealers,453920,Art Dealers
+4B0000,All other retail,453930,Manufactured (Mobile) Home Dealers,453930,Manufactured (Mobile) Home Dealers
+4B0000,All other retail,453991,Tobacco Stores,453991,Tobacco Stores
+4B0000,All other retail,453998,All Other Miscellaneous Store Retailers (except Tobacco Stores),453998,All Other Miscellaneous Store Retailers (except Tobacco Stores)
+511110,Newspaper publishers,511110,Newspaper Publishers,511110,Newspaper Publishers
+511120,Periodical publishers,511120,Periodical Publishers,511120,Periodical Publishers
+511130,Book publishers,511130,Book Publishers,511130,Book Publishers
+5111A0,"Directory, mailing list, and other publishers",511140,Directory and Mailing List Publishers,511140,Directory and Mailing List Publishers
+5111A0,"Directory, mailing list, and other publishers",511191,Greeting Card Publishers,511191,Greeting Card Publishers
+5111A0,"Directory, mailing list, and other publishers",511199,All Other Publishers,511199,All Other Publishers
+511200,Software publishers,511210,Software Publishers,511210,Software Publishers
+512100,Motion picture and video industries,512110,Motion Picture and Video Production,512110,Motion Picture and Video Production
+512100,Motion picture and video industries,512120,Motion Picture and Video Distribution,512120,Motion Picture and Video Distribution
+512100,Motion picture and video industries,512131,Motion Picture Theaters (except Drive-Ins),512131,Motion Picture Theaters (except Drive-Ins)
+512100,Motion picture and video industries,512132,Drive-In Motion Picture Theaters,512132,Drive-In Motion Picture Theaters
+512100,Motion picture and video industries,512191,Teleproduction and Other Postproduction Services,512191,Teleproduction and Other Postproduction Services
+512100,Motion picture and video industries,512199,Other Motion Picture and Video Industries,512199,Other Motion Picture and Video Industries
+512200,Sound recording industries,512210,Record Production,512250,Record Production and Distribution
+512200,Sound recording industries,512220,Integrated Record Production/Distribution,512250,Record Production and Distribution
+512200,Sound recording industries,512230,Music Publishers,512230,Music Publishers
+512200,Sound recording industries,512240,Sound Recording Studios,512240,Sound Recording Studios
+512200,Sound recording industries,512290,Other Sound Recording Industries,512290,Other Sound Recording Industries
+515100,Radio and television broadcasting,515111,Radio Networks,515111,Radio Networks
+515100,Radio and television broadcasting,515112,Radio Stations,515112,Radio Stations
+515100,Radio and television broadcasting,515120,Television Broadcasting,515120,Television Broadcasting
+515200,Cable and other subscription programming,515210,Cable and Other Subscription Programming,515210,Cable and Other Subscription Programming
+517110,Wired telecommunications carriers,517110,Wired Telecommunications Carriers,517311,Wired Telecommunications Carriers
+517210,Wireless telecommunications carriers (except satellite),517210,Wireless Telecommunications Carriers (except Satellite),517312,Wireless Telecommunications Carriers (except Satellite)
+517A00,"Satellite, telecommunications resellers, and all other telecommunications",517410,Satellite Telecommunications,517410,Satellite Telecommunications
+517A00,"Satellite, telecommunications resellers, and all other telecommunications",517911,Telecommunications Resellers,517911,Telecommunications Resellers
+517A00,"Satellite, telecommunications resellers, and all other telecommunications",517919,All Other Telecommunications,517919,All Other Telecommunications
+518200,"Data processing, hosting, and related services",518210,"Data Processing, Hosting, and Related Services",518210,"Data Processing, Hosting, and Related Services"
+519130,Internet publishing and broadcasting and Web search portals,519130,Internet Publishing and Broadcasting and Web Search Portals,519130,Internet Publishing and Broadcasting and Web Search Portals
+5191A0,"News syndicates, libraries, archives and all other information services",519190,All Other Information Services,519190,All Other Information Services
+5191A0,"News syndicates, libraries, archives and all other information services",519110,News Syndicates,519110,News Syndicates
+5191A0,"News syndicates, libraries, archives and all other information services",519120,Libraries and Archives,519120,Libraries and Archives
+522A00,Nondepository credit intermediation and related activities,522210,Credit Card Issuing,522210,Credit Card Issuing
+522A00,Nondepository credit intermediation and related activities,522220,Sales Financing,522220,Sales Financing
+522A00,Nondepository credit intermediation and related activities,522291,Consumer Lending,522291,Consumer Lending
+522A00,Nondepository credit intermediation and related activities,522292,Real Estate Credit,522292,Real Estate Credit
+522A00,Nondepository credit intermediation and related activities,522293,International Trade Financing,522293,International Trade Financing
+522A00,Nondepository credit intermediation and related activities,522294,Secondary Market Financing,522294,Secondary Market Financing
+522A00,Nondepository credit intermediation and related activities,522298,All Other Nondepository Credit Intermediation,522298,All Other Nondepository Credit Intermediation
+522A00,Nondepository credit intermediation and related activities,522310,Mortgage and Nonmortgage Loan Brokers,522310,Mortgage and Nonmortgage Loan Brokers
+522A00,Nondepository credit intermediation and related activities,522320,"Financial Transactions Processing, Reserve, and Clearinghouse Activities",522320,"Financial Transactions Processing, Reserve, and Clearinghouse Activities"
+522A00,Nondepository credit intermediation and related activities,522390,Other Activities Related to Credit Intermediation,522390,Other Activities Related to Credit Intermediation
+523900,Other financial investment activities,523910,Miscellaneous Intermediation,523910,Miscellaneous Intermediation
+523900,Other financial investment activities,523920,Portfolio Management,523920,Portfolio Management
+523900,Other financial investment activities,523930,Investment Advice,523930,Investment Advice
+523900,Other financial investment activities,523991,"Trust, Fiduciary, and Custody Activities",523991,"Trust, Fiduciary, and Custody Activities"
+523900,Other financial investment activities,523999,Miscellaneous Financial Investment Activities,523999,Miscellaneous Financial Investment Activities
+523A00,Securities and commodity contracts intermediation and brokerage,523110,Investment Banking and Securities Dealing,523110,Investment Banking and Securities Dealing
+523A00,Securities and commodity contracts intermediation and brokerage,523120,Securities Brokerage,523120,Securities Brokerage
+523A00,Securities and commodity contracts intermediation and brokerage,523130,Commodity Contracts Dealing,523130,Commodity Contracts Dealing
+523A00,Securities and commodity contracts intermediation and brokerage,523140,Commodity Contracts Brokerage,523140,Commodity Contracts Brokerage
+523A00,Securities and commodity contracts intermediation and brokerage,523210,Securities and Commodity Exchanges,523210,Securities and Commodity Exchanges
+524113,Direct life insurance carriers,524113,Direct Life Insurance Carriers,524113,Direct Life Insurance Carriers
+5241XX,"Insurance carriers, except direct life",524114,Direct Health and Medical Insurance Carriers,524114,Direct Health and Medical Insurance Carriers
+5241XX,"Insurance carriers, except direct life",524126,Direct Property and Casualty Insurance Carriers,524126,Direct Property and Casualty Insurance Carriers
+5241XX,"Insurance carriers, except direct life",524127,Direct Title Insurance Carriers,524127,Direct Title Insurance Carriers
+5241XX,"Insurance carriers, except direct life",524128,"Other Direct Insurance (except Life, Health, and Medical) Carriers",524128,"Other Direct Insurance (except Life, Health, and Medical) Carriers"
+5241XX,"Insurance carriers, except direct life",524130,Reinsurance Carriers,524130,Reinsurance Carriers
+524200,"Insurance agencies, brokerages, and related activities",524210,Insurance Agencies and Brokerages,524210,Insurance Agencies and Brokerages
+524200,"Insurance agencies, brokerages, and related activities",524291,Claims Adjusting,524291,Claims Adjusting
+524200,"Insurance agencies, brokerages, and related activities",524292,Third Party Administration of Insurance and Pension Funds,524292,Third Party Administration of Insurance and Pension Funds
+524200,"Insurance agencies, brokerages, and related activities",524298,All Other Insurance Related Activities,524298,All Other Insurance Related Activities
+525000,"Funds, trusts, and other financial vehicles",525110,Pension Funds,525110,Pension Funds
+525000,"Funds, trusts, and other financial vehicles",525120,Health and Welfare Funds,525120,Health and Welfare Funds
+525000,"Funds, trusts, and other financial vehicles",525190,Other Insurance Funds,525190,Other Insurance Funds
+525000,"Funds, trusts, and other financial vehicles",525910,Open-End Investment Funds,525910,Open-End Investment Funds
+525000,"Funds, trusts, and other financial vehicles",525920,"Trusts, Estates, and Agency Accounts",525920,"Trusts, Estates, and Agency Accounts"
+525000,"Funds, trusts, and other financial vehicles",525990,Other Financial Vehicles,525990,Other Financial Vehicles
+52A000,Monetary authorities and depository credit intermediation,521110,Monetary Authorities-Central Bank,521110,Monetary Authorities-Central Bank
+52A000,Monetary authorities and depository credit intermediation,522110,Commercial Banking,522110,Commercial Banking
+52A000,Monetary authorities and depository credit intermediation,522120,Savings Institutions,522120,Savings Institutions
+52A000,Monetary authorities and depository credit intermediation,522130,Credit Unions,522130,Credit Unions
+52A000,Monetary authorities and depository credit intermediation,522190,Other Depository Credit Intermediation,522190,Other Depository Credit Intermediation
+531HST,Tenant-occupied housing,531110,Lessors of Residential Buildings and Dwellings,531110,Lessors of Residential Buildings and Dwellings
+531HST,Tenant-occupied housing,531120,Lessors of Nonresidential Buildings (except Miniwarehouses),531120,Lessors of Nonresidential Buildings (except Miniwarehouses)
+531HST,Tenant-occupied housing,531130,Lessors of Miniwarehouses and Self-Storage Units,531130,Lessors of Miniwarehouses and Self-Storage Units
+531HST,Tenant-occupied housing,531190,Lessors of Other Real Estate Property,531190,Lessors of Other Real Estate Property
+531HST,Tenant-occupied housing,531210,Offices of Real Estate Agents and Brokers,531210,Offices of Real Estate Agents and Brokers
+531HST,Tenant-occupied housing,531311,Residential Property Managers,531311,Residential Property Managers
+531HST,Tenant-occupied housing,531312,Nonresidential Property Managers,531312,Nonresidential Property Managers
+531HST,Tenant-occupied housing,531320,Offices of Real Estate Appraisers,531320,Offices of Real Estate Appraisers
+531HST,Tenant-occupied housing,531390,Other Activities Related to Real Estate,531390,Other Activities Related to Real Estate
+531ORE,Other real estate,531110,Lessors of Residential Buildings and Dwellings,531110,Lessors of Residential Buildings and Dwellings
+531ORE,Other real estate,531120,Lessors of Nonresidential Buildings (except Miniwarehouses),531120,Lessors of Nonresidential Buildings (except Miniwarehouses)
+531ORE,Other real estate,531130,Lessors of Miniwarehouses and Self-Storage Units,531130,Lessors of Miniwarehouses and Self-Storage Units
+531ORE,Other real estate,531190,Lessors of Other Real Estate Property,531190,Lessors of Other Real Estate Property
+531ORE,Other real estate,531210,Offices of Real Estate Agents and Brokers,531210,Offices of Real Estate Agents and Brokers
+531ORE,Other real estate,531311,Residential Property Managers,531311,Residential Property Managers
+531ORE,Other real estate,531312,Nonresidential Property Managers,531312,Nonresidential Property Managers
+531ORE,Other real estate,531320,Offices of Real Estate Appraisers,531320,Offices of Real Estate Appraisers
+531ORE,Other real estate,531390,Other Activities Related to Real Estate,531390,Other Activities Related to Real Estate
+532100,Automotive equipment rental and leasing,532111,Passenger Car Rental,532111,Passenger Car Rental
+532100,Automotive equipment rental and leasing,532112,Passenger Car Leasing,532112,Passenger Car Leasing
+532100,Automotive equipment rental and leasing,532120,"Truck, Utility Trailer, and RV (Recreational Vehicle) Rental and Leasing",532120,"Truck, Utility Trailer, and RV (Recreational Vehicle) Rental and Leasing"
+532400,Commercial and industrial machinery and equipment rental and leasing,532411,"Commercial Air, Rail, and Water Transportation Equipment Rental and Leasing",532411,"Commercial Air, Rail, and Water Transportation Equipment Rental and Leasing"
+532400,Commercial and industrial machinery and equipment rental and leasing,532412,"Construction, Mining, and Forestry Machinery and Equipment Rental and Leasing",532412,"Construction, Mining, and Forestry Machinery and Equipment Rental and Leasing"
+532400,Commercial and industrial machinery and equipment rental and leasing,532420,Office Machinery and Equipment Rental and Leasing,532420,Office Machinery and Equipment Rental and Leasing
+532400,Commercial and industrial machinery and equipment rental and leasing,532490,Other Commercial and Industrial Machinery and Equipment Rental and Leasing,532490,Other Commercial and Industrial Machinery and Equipment Rental and Leasing
+532A00,General and consumer goods rental,532210,Consumer Electronics and Appliances Rental,532210,Consumer Electronics and Appliances Rental
+532A00,General and consumer goods rental,532220,Formal Wear and Costume Rental,532281,Formal Wear and Costume Rental
+532A00,General and consumer goods rental,532230,Video Tape and Disc Rental,532282,Video Tape and Disc Rental
+532A00,General and consumer goods rental,532291,Home Health Equipment Rental,532283,Home Health Equipment Rental
+532A00,General and consumer goods rental,532292,Recreational Goods Rental,532284,Recreational Goods Rental
+532A00,General and consumer goods rental,532299,All Other Consumer Goods Rental,532289,All Other Consumer Goods Rental
+532A00,General and consumer goods rental,532310,General Rental Centers,532310,General Rental Centers
+533000,Lessors of nonfinancial intangible assets,533110,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),533110,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works)
+541100,Legal services,541110,Offices of Lawyers,541110,Offices of Lawyers
+541100,Legal services,541120,Offices of Notaries,541120,Offices of Notaries
+541100,Legal services,541191,Title Abstract and Settlement Offices,541191,Title Abstract and Settlement Offices
+541100,Legal services,541199,All Other Legal Services,541199,All Other Legal Services
+541200,"Accounting, tax preparation, bookkeeping, and payroll services",541211,Offices of Certified Public Accountants,541211,Offices of Certified Public Accountants
+541200,"Accounting, tax preparation, bookkeeping, and payroll services",541213,Tax Preparation Services,541213,Tax Preparation Services
+541200,"Accounting, tax preparation, bookkeeping, and payroll services",541214,Payroll Services,541214,Payroll Services
+541200,"Accounting, tax preparation, bookkeeping, and payroll services",541219,Other Accounting Services,541219,Other Accounting Services
+541300,"Architectural, engineering, and related services",541310,Architectural Services,541310,Architectural Services
+541300,"Architectural, engineering, and related services",541320,Landscape Architectural Services,541320,Landscape Architectural Services
+541300,"Architectural, engineering, and related services",541330,Engineering Services,541330,Engineering Services
+541300,"Architectural, engineering, and related services",541340,Drafting Services,541340,Drafting Services
+541300,"Architectural, engineering, and related services",541350,Building Inspection Services,541350,Building Inspection Services
+541300,"Architectural, engineering, and related services",541360,Geophysical Surveying and Mapping Services,541360,Geophysical Surveying and Mapping Services
+541300,"Architectural, engineering, and related services",541370,Surveying and Mapping (except Geophysical) Services,541370,Surveying and Mapping (except Geophysical) Services
+541300,"Architectural, engineering, and related services",541380,Testing Laboratories,541380,Testing Laboratories
+541400,Specialized design services,541410,Interior Design Services,541410,Interior Design Services
+541400,Specialized design services,541420,Industrial Design Services,541420,Industrial Design Services
+541400,Specialized design services,541430,Graphic Design Services,541430,Graphic Design Services
+541400,Specialized design services,541490,Other Specialized Design Services,541490,Other Specialized Design Services
+541511,Custom computer programming services,541511,Custom Computer Programming Services,541511,Custom Computer Programming Services
+541512,Computer systems design services,541512,Computer Systems Design Services,541512,Computer Systems Design Services
+54151A,"Other computer related services, including facilities management",541513,Computer Facilities Management Services,541513,Computer Facilities Management Services
+54151A,"Other computer related services, including facilities management",541519,Other Computer Related Services,541519,Other Computer Related Services
+541610,Management consulting services,541611,Administrative Management and General Management Consulting Services,541611,Administrative Management and General Management Consulting Services
+541610,Management consulting services,541612,Human Resources Consulting Services,541612,Human Resources Consulting Services
+541610,Management consulting services,541613,Marketing Consulting Services,541613,Marketing Consulting Services
+541610,Management consulting services,541614,"Process, Physical Distribution, and Logistics Consulting Services",541614,"Process, Physical Distribution, and Logistics Consulting Services"
+541610,Management consulting services,541618,Other Management Consulting Services,541618,Other Management Consulting Services
+5416A0,Environmental and other technical consulting services,541620,Environmental Consulting Services,541620,Environmental Consulting Services
+5416A0,Environmental and other technical consulting services,541690,Other Scientific and Technical Consulting Services,541690,Other Scientific and Technical Consulting Services
+541700,Scientific research and development services,541711,Research and Development in Biotechnology - nanobiotechnologies research and experimental development laboratories,541713,Research and Development in Nanotechnology
+541700,Scientific research and development services,541711,Research and Development in Biotechnology - except nanobiotechnologies research and experimental development laboratories,541714,Research and Development in Biotechnology (except Nanobiotechnology)
+541700,Scientific research and development services,541712,"Research and Development in the Physical, Engineering, and Life Sciences (except Biotechnology) - nanotechnology research and experimental development laboratories",541713,Research and Development in Nanotechnology
+541700,Scientific research and development services,541712,"Research and Development in the Physical, Engineering, and Life Sciences (except Biotechnology) - except nanotechnology research and experimental development laboratories",541715,"Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)"
+541700,Scientific research and development services,541720,Research and Development in the Social Sciences and Humanities,541720,Research and Development in the Social Sciences and Humanities
+541800,"Advertising, public relations, and related services",541810,Advertising Agencies,541810,Advertising Agencies
+541800,"Advertising, public relations, and related services",541820,Public Relations Agencies,541820,Public Relations Agencies
+541800,"Advertising, public relations, and related services",541830,Media Buying Agencies,541830,Media Buying Agencies
+541800,"Advertising, public relations, and related services",541840,Media Representatives,541840,Media Representatives
+541800,"Advertising, public relations, and related services",541850,Outdoor Advertising,541850,Outdoor Advertising
+541800,"Advertising, public relations, and related services",541860,Direct Mail Advertising,541860,Direct Mail Advertising
+541800,"Advertising, public relations, and related services",541870,Advertising Material Distribution Services,541870,Advertising Material Distribution Services
+541800,"Advertising, public relations, and related services",541890,Other Services Related to Advertising,541890,Other Services Related to Advertising
+541920,Photographic services,541921,"Photography Studios, Portrait",541921,"Photography Studios, Portrait"
+541920,Photographic services,541922,Commercial Photography,541922,Commercial Photography
+541940,Veterinary services,541940,Veterinary Services,541940,Veterinary Services
+5419A0,"All other miscellaneous professional, scientific, and technical services",541910,Marketing Research and Public Opinion Polling,541910,Marketing Research and Public Opinion Polling
+5419A0,"All other miscellaneous professional, scientific, and technical services",541930,Translation and Interpretation Services,541930,Translation and Interpretation Services
+5419A0,"All other miscellaneous professional, scientific, and technical services",541990,"All Other Professional, Scientific, and Technical Services",541990,"All Other Professional, Scientific, and Technical Services"
+550000,Management of companies and enterprises,551111,Offices of Bank Holding Companies,551111,Offices of Bank Holding Companies
+550000,Management of companies and enterprises,551112,Offices of Other Holding Companies,551112,Offices of Other Holding Companies
+550000,Management of companies and enterprises,551114,"Corporate, Subsidiary, and Regional Managing Offices",551114,"Corporate, Subsidiary, and Regional Managing Offices"
+561100,Office administrative services,561110,Office Administrative Services,561110,Office Administrative Services
+561200,Facilities support services,561210,Facilities Support Services,561210,Facilities Support Services
+561300,Employment services,561311,Employment Placement Agencies,561311,Employment Placement Agencies
+561300,Employment services,561312,Executive Search Services,561312,Executive Search Services
+561300,Employment services,561320,Temporary Help Services,561320,Temporary Help Services
+561300,Employment services,561330,Professional Employer Organizations,561330,Professional Employer Organizations
+561400,Business support services,561410,Document Preparation Services,561410,Document Preparation Services
+561400,Business support services,561421,Telephone Answering Services,561421,Telephone Answering Services
+561400,Business support services,561422,Telemarketing Bureaus and Other Contact Centers,561422,Telemarketing Bureaus and Other Contact Centers
+561400,Business support services,561431,Private Mail Centers,561431,Private Mail Centers
+561400,Business support services,561439,Other Business Service Centers (including Copy Shops),561439,Other Business Service Centers (including Copy Shops)
+561400,Business support services,561440,Collection Agencies,561440,Collection Agencies
+561400,Business support services,561450,Credit Bureaus,561450,Credit Bureaus
+561400,Business support services,561491,Repossession Services,561491,Repossession Services
+561400,Business support services,561492,Court Reporting and Stenotype Services,561492,Court Reporting and Stenotype Services
+561400,Business support services,561499,All Other Business Support Services,561499,All Other Business Support Services
+561500,Travel arrangement and reservation services,561510,Travel Agencies,561510,Travel Agencies
+561500,Travel arrangement and reservation services,561520,Tour Operators,561520,Tour Operators
+561500,Travel arrangement and reservation services,561591,Convention and Visitors Bureaus,561591,Convention and Visitors Bureaus
+561500,Travel arrangement and reservation services,561599,All Other Travel Arrangement and Reservation Services,561599,All Other Travel Arrangement and Reservation Services
+561600,Investigation and security services,561611,Investigation Services,561611,Investigation Services
+561600,Investigation and security services,561612,Security Guards and Patrol Services,561612,Security Guards and Patrol Services
+561600,Investigation and security services,561613,Armored Car Services,561613,Armored Car Services
+561600,Investigation and security services,561621,Security Systems Services (except Locksmiths),561621,Security Systems Services (except Locksmiths)
+561600,Investigation and security services,561622,Locksmiths,561622,Locksmiths
+561700,Services to buildings and dwellings,561710,Exterminating and Pest Control Services,561710,Exterminating and Pest Control Services
+561700,Services to buildings and dwellings,561720,Janitorial Services,561720,Janitorial Services
+561700,Services to buildings and dwellings,561730,Landscaping Services,561730,Landscaping Services
+561700,Services to buildings and dwellings,561740,Carpet and Upholstery Cleaning Services,561740,Carpet and Upholstery Cleaning Services
+561700,Services to buildings and dwellings,561790,Other Services to Buildings and Dwellings,561790,Other Services to Buildings and Dwellings
+561900,Other support services,561910,Packaging and Labeling Services,561910,Packaging and Labeling Services
+561900,Other support services,561920,Convention and Trade Show Organizers,561920,Convention and Trade Show Organizers
+561900,Other support services,561990,All Other Support Services,561990,All Other Support Services
+562000,Waste management and remediation services,562111,Solid Waste Collection,562111,Solid Waste Collection
+562000,Waste management and remediation services,562112,Hazardous Waste Collection,562112,Hazardous Waste Collection
+562000,Waste management and remediation services,562119,Other Waste Collection,562119,Other Waste Collection
+562000,Waste management and remediation services,562211,Hazardous Waste Treatment and Disposal,562211,Hazardous Waste Treatment and Disposal
+562000,Waste management and remediation services,562212,Solid Waste Landfill,562212,Solid Waste Landfill
+562000,Waste management and remediation services,562213,Solid Waste Combustors and Incinerators,562213,Solid Waste Combustors and Incinerators
+562000,Waste management and remediation services,562219,Other Nonhazardous Waste Treatment and Disposal,562219,Other Nonhazardous Waste Treatment and Disposal
+562000,Waste management and remediation services,562910,Remediation Services,562910,Remediation Services
+562000,Waste management and remediation services,562920,Materials Recovery Facilities,562920,Materials Recovery Facilities
+562000,Waste management and remediation services,562991,Septic Tank and Related Services,562991,Septic Tank and Related Services
+562000,Waste management and remediation services,562998,All Other Miscellaneous Waste Management Services,562998,All Other Miscellaneous Waste Management Services
+611100,Elementary and secondary schools,611110,Elementary and Secondary Schools,611110,Elementary and Secondary Schools
+611A00,"Junior colleges, colleges, universities, and professional schools",611210,Junior Colleges,611210,Junior Colleges
+611A00,"Junior colleges, colleges, universities, and professional schools",611310,"Colleges, Universities, and Professional Schools",611310,"Colleges, Universities, and Professional Schools"
+611B00,Other educational services,611410,Business and Secretarial Schools,611410,Business and Secretarial Schools
+611B00,Other educational services,611420,Computer Training,611420,Computer Training
+611B00,Other educational services,611430,Professional and Management Development Training,611430,Professional and Management Development Training
+611B00,Other educational services,611511,Cosmetology and Barber Schools,611511,Cosmetology and Barber Schools
+611B00,Other educational services,611512,Flight Training,611512,Flight Training
+611B00,Other educational services,611513,Apprenticeship Training,611513,Apprenticeship Training
+611B00,Other educational services,611519,Other Technical and Trade Schools,611519,Other Technical and Trade Schools
+611B00,Other educational services,611610,Fine Arts Schools,611610,Fine Arts Schools
+611B00,Other educational services,611620,Sports and Recreation Instruction,611620,Sports and Recreation Instruction
+611B00,Other educational services,611630,Language Schools,611630,Language Schools
+611B00,Other educational services,611691,Exam Preparation and Tutoring,611691,Exam Preparation and Tutoring
+611B00,Other educational services,611692,Automobile Driving Schools,611692,Automobile Driving Schools
+611B00,Other educational services,611699,All Other Miscellaneous Schools and Instruction,611699,All Other Miscellaneous Schools and Instruction
+611B00,Other educational services,611710,Educational Support Services,611710,Educational Support Services
+621100,Offices of physicians,621111,Offices of Physicians (except Mental Health Specialists),621111,Offices of Physicians (except Mental Health Specialists)
+621100,Offices of physicians,621112,"Offices of Physicians, Mental Health Specialists",621112,"Offices of Physicians, Mental Health Specialists"
+621200,Offices of dentists,621210,Offices of Dentists,621210,Offices of Dentists
+621300,Offices of other health practitioners,621310,Offices of Chiropractors,621310,Offices of Chiropractors
+621300,Offices of other health practitioners,621320,Offices of Optometrists,621320,Offices of Optometrists
+621300,Offices of other health practitioners,621330,Offices of Mental Health Practitioners (except Physicians),621330,Offices of Mental Health Practitioners (except Physicians)
+621300,Offices of other health practitioners,621340,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",621340,"Offices of Physical, Occupational and Speech Therapists, and Audiologists"
+621300,Offices of other health practitioners,621391,Offices of Podiatrists,621391,Offices of Podiatrists
+621300,Offices of other health practitioners,621399,Offices of All Other Miscellaneous Health Practitioners,621399,Offices of All Other Miscellaneous Health Practitioners
+621400,Outpatient care centers,621410,Family Planning Centers,621410,Family Planning Centers
+621400,Outpatient care centers,621420,Outpatient Mental Health and Substance Abuse Centers,621420,Outpatient Mental Health and Substance Abuse Centers
+621400,Outpatient care centers,621491,HMO Medical Centers,621491,HMO Medical Centers
+621400,Outpatient care centers,621492,Kidney Dialysis Centers,621492,Kidney Dialysis Centers
+621400,Outpatient care centers,621493,Freestanding Ambulatory Surgical and Emergency Centers,621493,Freestanding Ambulatory Surgical and Emergency Centers
+621400,Outpatient care centers,621498,All Other Outpatient Care Centers,621498,All Other Outpatient Care Centers
+621500,Medical and diagnostic laboratories,621511,Medical Laboratories,621511,Medical Laboratories
+621500,Medical and diagnostic laboratories,621512,Diagnostic Imaging Centers,621512,Diagnostic Imaging Centers
+621600,Home health care services,621610,Home Health Care Services,621610,Home Health Care Services
+621900,Other ambulatory health care services,621910,Ambulance Services,621910,Ambulance Services
+621900,Other ambulatory health care services,621991,Blood and Organ Banks,621991,Blood and Organ Banks
+621900,Other ambulatory health care services,621999,All Other Miscellaneous Ambulatory Health Care Services,621999,All Other Miscellaneous Ambulatory Health Care Services
+622000,Hospitals,622110,General Medical and Surgical Hospitals,622110,General Medical and Surgical Hospitals
+622000,Hospitals,622210,Psychiatric and Substance Abuse Hospitals,622210,Psychiatric and Substance Abuse Hospitals
+622000,Hospitals,622310,Specialty (except Psychiatric and Substance Abuse) Hospitals,622310,Specialty (except Psychiatric and Substance Abuse) Hospitals
+623A00,Nursing and community care facilities,623110,Nursing Care Facilities (Skilled Nursing Facilities),623110,Nursing Care Facilities (Skilled Nursing Facilities)
+623A00,Nursing and community care facilities,623311,Continuing Care Retirement Communities,623311,Continuing Care Retirement Communities
+623A00,Nursing and community care facilities,623312,Assisted Living Facilities for the Elderly,623312,Assisted Living Facilities for the Elderly
+623B00,"Residential mental health, substance abuse, and other residential care facilities",623210,Residential Intellectual and Developmental Disability Facilities,623210,Residential Intellectual and Developmental Disability Facilities
+623B00,"Residential mental health, substance abuse, and other residential care facilities",623220,Residential Mental Health and Substance Abuse Facilities,623220,Residential Mental Health and Substance Abuse Facilities
+623B00,"Residential mental health, substance abuse, and other residential care facilities",623990,Other Residential Care Facilities,623990,Other Residential Care Facilities
+624100,Individual and family services,624110,Child and Youth Services,624110,Child and Youth Services
+624100,Individual and family services,624120,Services for the Elderly and Persons with Disabilities,624120,Services for the Elderly and Persons with Disabilities
+624100,Individual and family services,624190,Other Individual and Family Services,624190,Other Individual and Family Services
+624400,Child day care services,624410,Child Day Care Services,624410,Child Day Care Services
+624A00,"Community food, housing, and other relief services, including vocational rehabilitation services",624210,Community Food Services,624210,Community Food Services
+624A00,"Community food, housing, and other relief services, including vocational rehabilitation services",624221,Temporary Shelters,624221,Temporary Shelters
+624A00,"Community food, housing, and other relief services, including vocational rehabilitation services",624229,Other Community Housing Services,624229,Other Community Housing Services
+624A00,"Community food, housing, and other relief services, including vocational rehabilitation services",624230,Emergency and Other Relief Services,624230,Emergency and Other Relief Services
+624A00,"Community food, housing, and other relief services, including vocational rehabilitation services",624310,Vocational Rehabilitation Services,624310,Vocational Rehabilitation Services
+711100,Performing arts companies,711110,Theater Companies and Dinner Theaters,711110,Theater Companies and Dinner Theaters
+711100,Performing arts companies,711120,Dance Companies,711120,Dance Companies
+711100,Performing arts companies,711130,Musical Groups and Artists,711130,Musical Groups and Artists
+711100,Performing arts companies,711190,Other Performing Arts Companies,711190,Other Performing Arts Companies
+711200,Spectator sports,711211,Sports Teams and Clubs,711211,Sports Teams and Clubs
+711200,Spectator sports,711212,Racetracks,711212,Racetracks
+711200,Spectator sports,711219,Other Spectator Sports,711219,Other Spectator Sports
+711500,"Independent artists, writers, and performers",711510,"Independent Artists, Writers, and Performers",711510,"Independent Artists, Writers, and Performers"
+711A00,Promoters of performing arts and sports and agents for public figures,711310,"Promoters of Performing Arts, Sports, and Similar Events with Facilities",711310,"Promoters of Performing Arts, Sports, and Similar Events with Facilities"
+711A00,Promoters of performing arts and sports and agents for public figures,711320,"Promoters of Performing Arts, Sports, and Similar Events without Facilities",711320,"Promoters of Performing Arts, Sports, and Similar Events without Facilities"
+711A00,Promoters of performing arts and sports and agents for public figures,711410,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures",711410,"Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures"
+712000,"Museums, historical sites, zoos, and parks",712110,Museums,712110,Museums
+712000,"Museums, historical sites, zoos, and parks",712120,Historical Sites,712120,Historical Sites
+712000,"Museums, historical sites, zoos, and parks",712130,Zoos and Botanical Gardens,712130,Zoos and Botanical Gardens
+712000,"Museums, historical sites, zoos, and parks",712190,Nature Parks and Other Similar Institutions,712190,Nature Parks and Other Similar Institutions
+713100,Amusement parks and arcades,713110,Amusement and Theme Parks,713110,Amusement and Theme Parks
+713100,Amusement parks and arcades,713120,Amusement Arcades,713120,Amusement Arcades
+713200,Gambling industries (except casino hotels),713210,Casinos (except Casino Hotels),713210,Casinos (except Casino Hotels)
+713200,Gambling industries (except casino hotels),713290,Other Gambling Industries,713290,Other Gambling Industries
+713900,Other amusement and recreation industries,713910,Golf Courses and Country Clubs,713910,Golf Courses and Country Clubs
+713900,Other amusement and recreation industries,713920,Skiing Facilities,713920,Skiing Facilities
+713900,Other amusement and recreation industries,713930,Marinas,713930,Marinas
+713900,Other amusement and recreation industries,713940,Fitness and Recreational Sports Centers,713940,Fitness and Recreational Sports Centers
+713900,Other amusement and recreation industries,713950,Bowling Centers,713950,Bowling Centers
+713900,Other amusement and recreation industries,713990,All Other Amusement and Recreation Industries,713990,All Other Amusement and Recreation Industries
+721000,Accommodation,721110,Hotels (except Casino Hotels) and Motels,721110,Hotels (except Casino Hotels) and Motels
+721000,Accommodation,721120,Casino Hotels,721120,Casino Hotels
+721000,Accommodation,721191,Bed-and-Breakfast Inns,721191,Bed-and-Breakfast Inns
+721000,Accommodation,721199,All Other Traveler Accommodation,721199,All Other Traveler Accommodation
+721000,Accommodation,721211,RV (Recreational Vehicle) Parks and Campgrounds,721211,RV (Recreational Vehicle) Parks and Campgrounds
+721000,Accommodation,721214,Recreational and Vacation Camps (except Campgrounds),721214,Recreational and Vacation Camps (except Campgrounds)
+721000,Accommodation,721310,Rooming and Boarding Houses,721310,"Rooming and Boarding Houses, Dormitories, and Workers' Camps"
+722110,Full-service restaurants,722511,Full-Service Restaurants,722511,Full-Service Restaurants
+722211,Limited-service restaurants,722513,Limited-Service Restaurants,722513,Limited-Service Restaurants
+722A00,All other food and drinking places,722514,"Cafeterias, Grill Buffets, and Buffets",722514,"Cafeterias, Grill Buffets, and Buffets"
+722A00,All other food and drinking places,722515,Snack and Nonalcoholic Beverage Bars,722515,Snack and Nonalcoholic Beverage Bars
+722A00,All other food and drinking places,722310,Food Service Contractors,722310,Food Service Contractors
+722A00,All other food and drinking places,722320,Caterers,722320,Caterers
+722A00,All other food and drinking places,722330,Mobile Food Services,722330,Mobile Food Services
+722A00,All other food and drinking places,722410,Drinking Places (Alcoholic Beverages),722410,Drinking Places (Alcoholic Beverages)
+811100,Automotive repair and maintenance (including car washes),811111,General Automotive Repair,811111,General Automotive Repair
+811100,Automotive repair and maintenance (including car washes),811112,Automotive Exhaust System Repair,811112,Automotive Exhaust System Repair
+811100,Automotive repair and maintenance (including car washes),811113,Automotive Transmission Repair,811113,Automotive Transmission Repair
+811100,Automotive repair and maintenance (including car washes),811118,Other Automotive Mechanical and Electrical Repair and Maintenance,811118,Other Automotive Mechanical and Electrical Repair and Maintenance
+811100,Automotive repair and maintenance (including car washes),811121,"Automotive Body, Paint, and Interior Repair and Maintenance",811121,"Automotive Body, Paint, and Interior Repair and Maintenance"
+811100,Automotive repair and maintenance (including car washes),811122,Automotive Glass Replacement Shops,811122,Automotive Glass Replacement Shops
+811100,Automotive repair and maintenance (including car washes),811191,Automotive Oil Change and Lubrication Shops,811191,Automotive Oil Change and Lubrication Shops
+811100,Automotive repair and maintenance (including car washes),811192,Car Washes,811192,Car Washes
+811100,Automotive repair and maintenance (including car washes),811198,All Other Automotive Repair and Maintenance,811198,All Other Automotive Repair and Maintenance
+811200,Electronic and precision equipment repair and maintenance,811211,Consumer Electronics Repair and Maintenance,811211,Consumer Electronics Repair and Maintenance
+811200,Electronic and precision equipment repair and maintenance,811212,Computer and Office Machine Repair and Maintenance,811212,Computer and Office Machine Repair and Maintenance
+811200,Electronic and precision equipment repair and maintenance,811213,Communication Equipment Repair and Maintenance,811213,Communication Equipment Repair and Maintenance
+811200,Electronic and precision equipment repair and maintenance,811219,Other Electronic and Precision Equipment Repair and Maintenance,811219,Other Electronic and Precision Equipment Repair and Maintenance
+811300,Commercial and industrial machinery and equipment repair and maintenance,811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,811310,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance
+811400,Personal and household goods repair and maintenance,811411,Home and Garden Equipment Repair and Maintenance,811411,Home and Garden Equipment Repair and Maintenance
+811400,Personal and household goods repair and maintenance,811412,Appliance Repair and Maintenance,811412,Appliance Repair and Maintenance
+811400,Personal and household goods repair and maintenance,811420,Reupholstery and Furniture Repair,811420,Reupholstery and Furniture Repair
+811400,Personal and household goods repair and maintenance,811430,Footwear and Leather Goods Repair,811430,Footwear and Leather Goods Repair
+811400,Personal and household goods repair and maintenance,811490,Other Personal and Household Goods Repair and Maintenance,811490,Other Personal and Household Goods Repair and Maintenance
+812100,Personal care services,812111,Barber Shops,812111,Barber Shops
+812100,Personal care services,812112,Beauty Salons,812112,Beauty Salons
+812100,Personal care services,812113,Nail Salons,812113,Nail Salons
+812100,Personal care services,812191,Diet and Weight Reducing Centers,812191,Diet and Weight Reducing Centers
+812100,Personal care services,812199,Other Personal Care Services,812199,Other Personal Care Services
+812200,Death care services,812210,Funeral Homes and Funeral Services,812210,Funeral Homes and Funeral Services
+812200,Death care services,812220,Cemeteries and Crematories,812220,Cemeteries and Crematories
+812300,Dry-cleaning and laundry services,812310,Coin-Operated Laundries and Drycleaners,812310,Coin-Operated Laundries and Drycleaners
+812300,Dry-cleaning and laundry services,812320,Drycleaning and Laundry Services (except Coin-Operated),812320,Drycleaning and Laundry Services (except Coin-Operated)
+812300,Dry-cleaning and laundry services,812331,Linen Supply,812331,Linen Supply
+812300,Dry-cleaning and laundry services,812332,Industrial Launderers,812332,Industrial Launderers
+812900,Other personal services,812910,Pet Care (except Veterinary) Services,812910,Pet Care (except Veterinary) Services
+812900,Other personal services,812921,Photofinishing Laboratories (except One-Hour),812921,Photofinishing Laboratories (except One-Hour)
+812900,Other personal services,812922,One-Hour Photofinishing,812922,One-Hour Photofinishing
+812900,Other personal services,812930,Parking Lots and Garages,812930,Parking Lots and Garages
+812900,Other personal services,812990,All Other Personal Services,812990,All Other Personal Services
+813100,Religious organizations,813110,Religious Organizations,813110,Religious Organizations
+813A00,"Grantmaking, giving, and social advocacy organizations",813211,Grantmaking Foundations,813211,Grantmaking Foundations
+813A00,"Grantmaking, giving, and social advocacy organizations",813212,Voluntary Health Organizations,813212,Voluntary Health Organizations
+813A00,"Grantmaking, giving, and social advocacy organizations",813219,Other Grantmaking and Giving Services,813219,Other Grantmaking and Giving Services
+813A00,"Grantmaking, giving, and social advocacy organizations",813311,Human Rights Organizations,813311,Human Rights Organizations
+813A00,"Grantmaking, giving, and social advocacy organizations",813312,"Environment, Conservation and Wildlife Organizations",813312,"Environment, Conservation and Wildlife Organizations"
+813A00,"Grantmaking, giving, and social advocacy organizations",813319,Other Social Advocacy Organizations,813319,Other Social Advocacy Organizations
+813B00,"Civic, social, professional, and similar organizations",813410,Civic and Social Organizations,813410,Civic and Social Organizations
+813B00,"Civic, social, professional, and similar organizations",813910,Business Associations,813910,Business Associations
+813B00,"Civic, social, professional, and similar organizations",813920,Professional Organizations,813920,Professional Organizations
+813B00,"Civic, social, professional, and similar organizations",813930,Labor Unions and Similar Labor Organizations,813930,Labor Unions and Similar Labor Organizations
+813B00,"Civic, social, professional, and similar organizations",813940,Political Organizations,813940,Political Organizations
+813B00,"Civic, social, professional, and similar organizations",813990,"Other Similar Organizations (except Business, Professional, Labor, and Political Organizations)",813990,"Other Similar Organizations (except Business, Professional, Labor, and Political Organizations)"
+814000,Private households,814110,Private Households,814110,Private Households

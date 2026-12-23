@@ -1,0 +1,3 @@
+sample,n_rows,numerator_metric,numerator_value,denominator_metric,denominator_value,coverage_share,note
+matched_companies,2026,scope1_plus_scope2plus3,6.397055745488935e9,full_emrio_scope1_plus_scope2plus3,6.562328367653026e10,0.09748149417547054,Matched companies as a share of global EMRIO Scope 1+2+3 emissions.
+reported_denominator_comparison,507,scope1_plus_scope2plus3,2.9279367770204115e9,full_emrio_scope1_plus_scope2plus3,6.562328367653026e10,0.044617346359148574,Comparison companies as a share of global EMRIO Scope 1+2+3 emissions.

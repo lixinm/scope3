@@ -1,0 +1,9 @@
+metric,value,note
+n_companies,507,Companies in the reported-benchmark comparison.
+median_relative_95pct_halfwidth_pct,0.2593,"Median company-level relative 95% interval half-width, transaction-link holdout."
+companies_halfwidth_le_0p5pct,341,Companies with relative 95% half-width <= 0.5%.
+companies_halfwidth_le_1pct,419,Companies with relative 95% half-width <= 1%.
+companies_halfwidth_le_5pct,493,Companies with relative 95% half-width <= 5%.
+companies_halfwidth_gt_5pct,14,Companies with relative 95% half-width > 5%.
+companies_halfwidth_gt_10pct,5,Companies with relative 95% half-width > 10%.
+n_holdout_iterations,30,Holdout iterations propagated to each company ratio.
